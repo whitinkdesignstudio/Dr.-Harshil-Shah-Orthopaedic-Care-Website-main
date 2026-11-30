@@ -53,7 +53,7 @@ export default function AVNPreservationPage() {
         title="AVN Early-Stage Joint Preservation | Dr. Harshil Shah"
         description="Preserve your natural hip joint and avoid total hip replacement with early AVN diagnosis, medical bisphosphonate therapy, and core decompression with BMAC in Ahmedabad."
         canonicalUrl="/treatments/avn-joint-preservation"
-        keywords="AVN hip treatment, avascular necrosis joint preservation, Dr Sanjay Agarwala AVN protocol, Dr Harshil Shah hip specialist Ahmedabad, core decompression BMAC hip, steroid induced AVN hip"
+        keywords="AVN hip treatment, avascular necrosis joint preservation, Dr Sanjay Agarwala AVN protocol, Dr Harshil Shah hip specialist Ahmedabad, core decompression BMAC hip, Steroid Induced AVN Hip, AVN Hip Treatment in Ahmedabad, Avascular Necrosis Treatment in Ahmedabad, AVN Hip Surgery, Core Decompression Surgery in Ahmedabad, Hip Joint Pain Treatment"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [

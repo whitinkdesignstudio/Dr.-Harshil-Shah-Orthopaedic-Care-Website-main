@@ -124,7 +124,7 @@ export default function TreatmentsPage() {
         title="Orthopaedic Treatments | Dr. Harshil Shah Ahmedabad"
         description="Explore specialist orthopaedic treatments by Dr. Harshil Shah in Ahmedabad: robotic knee replacement, hip replacement, arthroscopy, and sports injury care."
         canonicalUrl="/treatments"
-        keywords="robotic knee replacement Ahmedabad, hip replacement surgery, shoulder arthroscopy, ACL reconstruction Gujarat, sports injury doctor"
+        keywords="robotic knee replacement Ahmedabad, hip replacement surgery, shoulder arthroscopy, ACL reconstruction Gujarat, sports injury doctor, Orthopedic Treatments in Ahmedabad, Robotic Knee Replacement in Ahmedabad, Knee Replacement Surgery in Ahmedabad, Hip Replacement Surgery in Ahmedabad, Shoulder Arthroscopy in Ahmedabad, ACL Reconstruction in Ahmedabad, Sports Injury Treatment in Ahmedabad, Knee Arthritis Treatment in Ahmedabad"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [

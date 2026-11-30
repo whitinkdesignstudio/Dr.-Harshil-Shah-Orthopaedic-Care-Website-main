@@ -135,12 +135,6 @@ const campItems = [
     ],
     photos: [
       {
-        src: '/Media Coverage.webp',
-        title: 'SkyWalker™ Orthopedic Robotic System Launch',
-        subtitle: 'Curis Hospitals, Ahmedabad — Media Coverage',
-        tag: 'Media Coverage'
-      },
-      {
         src: '/Image_02-3-1024x853.webp',
         title: 'SkyWalker™ Robotic System Launch Event',
         subtitle: 'Launch ceremony at Curis Hospitals, Ahmedabad',
@@ -151,6 +145,22 @@ const campItems = [
         title: 'Robotic Joint Replacement Milestone',
         subtitle: 'Dr. Harshil Shah & team at Curis Hospitals, Ahmedabad',
         tag: 'Clinical Team'
+      }
+    ]
+  },
+  {
+    id: 'media-times-of-india-skywalker',
+    title: '“Our Vision Is to Transform Knee Replacement Surgery”',
+    metaLabel: 'Publication',
+    metaValue: 'Ahmedabad Times, The Times of India · 28 Nov 2026',
+    description:
+      'Featured in Ahmedabad Times (The Times of India), highlighting Curis Hospital becoming the first medical institution in western India to introduce the SkyWalker™ orthopedic robotic system with MicroPort Orthopedics. The report covers its CT-based patient-specific planning, motion-follow precision, and true medial-pivot knee philosophy for natural joint movement and recovery.',
+    photos: [
+      {
+        src: '/Media Coverage.webp',
+        title: 'Ahmedabad Times — SkyWalker™ Robotic System Coverage',
+        subtitle: 'Featured in Ahmedabad Times, The Times of India (28 Nov 2026)',
+        tag: 'Media Coverage'
       }
     ]
   }
@@ -238,6 +248,56 @@ export default function AboutPage() {
   const [selectedExperience, setSelectedExperience] = useState(0);
   const [activeCampPhoto, setActiveCampPhoto] = useState(null);
   const [currentPhilosophyIndex, setCurrentPhilosophyIndex] = useState(0);
+  const [campIndex, setCampIndex] = useState(0);
+  const [isCampTransitioning, setIsCampTransitioning] = useState(true);
+  const [isCampPaused, setIsCampPaused] = useState(false);
+
+  const loopedCampItems =
+    campItems.length > 2 ? [...campItems, ...campItems.slice(0, 2)] : campItems;
+
+  useEffect(() => {
+    if (campItems.length <= 2 || isCampPaused || activeCampPhoto) return;
+
+    const timer = setInterval(() => {
+      setIsCampTransitioning(true);
+      setCampIndex((prev) => (prev >= campItems.length ? campItems.length : prev + 1));
+    }, 4500);
+
+    return () => clearInterval(timer);
+  }, [isCampPaused, activeCampPhoto]);
+
+  const handleCampTransitionEnd = (e) => {
+    if (e.target !== e.currentTarget) return;
+    if (campIndex >= campItems.length) {
+      setIsCampTransitioning(false);
+      setCampIndex(0);
+    }
+  };
+
+  const nextCamp = () => {
+    if (campItems.length <= 2) return;
+    setIsCampTransitioning(true);
+    setCampIndex((prev) => (prev >= campItems.length ? campItems.length : prev + 1));
+  };
+
+  const prevCamp = () => {
+    if (campItems.length <= 2) return;
+    if (campIndex <= 0) {
+      setIsCampTransitioning(false);
+      setCampIndex(campItems.length);
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          setIsCampTransitioning(true);
+          setCampIndex(campItems.length - 1);
+        });
+      });
+      return;
+    }
+    setIsCampTransitioning(true);
+    setCampIndex((prev) => prev - 1);
+  };
+
+  const displayCampIndex = ((campIndex % campItems.length) + campItems.length) % campItems.length;
 
   const prevPhilosophy = () => {
     setCurrentPhilosophyIndex((prev) => (prev === 0 ? aboutFocusItems.length - 1 : prev - 1));
@@ -255,7 +315,7 @@ export default function AboutPage() {
         title="About Dr. Harshil Shah | Orthopaedic Surgeon Ahmedabad"
         description="Learn about Dr. Harshil Shah (MBBS, MS Orthopaedics), his fellowships at HSS New York and MGH Boston, and his patient-first orthopaedic care in Ahmedabad."
         canonicalUrl="/about"
-        keywords="Dr Harshil Shah, orthopaedic surgeon qualifications, HSS New York fellowship, MGH Boston, joint replacement surgeon Ahmedabad"
+        keywords="Dr Harshil Shah, orthopaedic surgeon qualifications, HSS New York Fellowship, MGH Boston, joint replacement surgeon Ahmedabad, Dr Harshil Shah Orthopedic Surgeon, Orthopedic Surgeon Qualifications, Orthopedic Surgeon Profile, Orthopedic Specialist Ahmedabad"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [
@@ -459,9 +519,18 @@ export default function AboutPage() {
         <div className="shell">
           <h2 className="section-title">Media Coverage &amp; Public Awareness</h2>
 
-          <div className="about-camp-container">
-            {campItems.map((camp) => (
-              <article key={camp.id} className="about-camp-box">
+          <div
+            className="about-camp-viewport"
+            onMouseEnter={() => setIsCampPaused(true)}
+            onMouseLeave={() => setIsCampPaused(false)}
+          >
+            <div
+              className={`about-camp-container ${isCampTransitioning ? 'is-transitioning' : ''}`}
+              style={{ '--camp-index': campIndex }}
+              onTransitionEnd={handleCampTransitionEnd}
+            >
+              {loopedCampItems.map((camp, idx) => (
+                <article key={`${camp.id}-${idx}`} className="about-camp-box">
                 {/* Top/Left: Auto-playing Image Slideshow */}
                 <div className="about-camp-left">
                   <CampSlideshow
@@ -527,7 +596,32 @@ export default function AboutPage() {
                 </div>
               </article>
             ))}
+            </div>
           </div>
+
+          {campItems.length > 2 && (
+            <div className="about-camp-nav" aria-label="Media coverage navigation">
+              <button
+                type="button"
+                className="about-camp-nav-btn"
+                onClick={prevCamp}
+                aria-label="Previous media coverage card"
+              >
+                ‹
+              </button>
+              <span className="about-camp-nav-counter">
+                {displayCampIndex + 1} / {campItems.length}
+              </span>
+              <button
+                type="button"
+                className="about-camp-nav-btn"
+                onClick={nextCamp}
+                aria-label="Next media coverage card"
+              >
+                ›
+              </button>
+            </div>
+          )}
         </div>
       </section>
 

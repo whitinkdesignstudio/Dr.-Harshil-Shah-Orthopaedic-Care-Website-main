@@ -89,7 +89,7 @@ export default function PatientGuidesPage() {
         title="Patient Journey & Treatment Guide | Dr. Harshil Shah"
         description="Step-by-step orthopaedic patient guide by Dr. Harshil Shah: pre-surgery preparation, consultation checklist, hospital care, and recovery milestones."
         canonicalUrl="/patient-guides"
-        keywords="patient treatment guide, knee surgery preparation, post surgery recovery tips, Dr Harshil Shah Ahmedabad"
+        keywords="patient treatment guide, Knee Surgery Preparation, post surgery recovery tips, Dr Harshil Shah Ahmedabad, Orthopedic Patient Guides, Knee Replacement Recovery Tips, Hip Replacement Recovery Tips, Orthopedic Treatment Guide"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [

@@ -97,7 +97,7 @@ export default function HomePage() {
       <SEO
         title="Dr. Harshil Shah | Orthopaedic Surgeon, Ahmedabad"
         description="Fellowship-trained in joint replacement and arthroscopy (HSS New York, MGH Boston). Knee, hip and shoulder care in Ahmedabad."
-        keywords="Dr Harshil Shah, orthopaedic surgeon in Ahmedabad, joint replacement surgeon Ahmedabad, knee replacement Ahmedabad, hip replacement Ahmedabad, shoulder arthroscopy Ahmedabad, AVN joint preservation"
+        keywords="Dr Harshil Shah, orthopaedic surgeon in Ahmedabad, joint replacement surgeon Ahmedabad, knee replacement Ahmedabad, hip replacement Ahmedabad, shoulder arthroscopy Ahmedabad, AVN joint preservation, Orthopedic Doctor in Ahmedabad, Orthopedic Surgeon in Ahmedabad, Best Orthopedic Surgeon in Ahmedabad, Best Orthopedic Doctor in Ahmedabad, Orthopedic Specialist in Ahmedabad, Joint Replacement Surgeon in Ahmedabad, Knee Replacement Surgeon in Ahmedabad, Hip Replacement Surgeon in Ahmedabad, Knee Pain Doctor in Ahmedabad"
         canonicalUrl="/"
         schema={{
           '@context': 'https://schema.org',

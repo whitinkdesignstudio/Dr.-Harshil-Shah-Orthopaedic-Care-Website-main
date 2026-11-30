@@ -261,7 +261,7 @@ export default function GalleryPage() {
         title="Clinical Gallery & Milestones | Dr. Harshil Shah Ahmedabad"
         description="Explore the clinical and surgical gallery of Dr. Harshil Shah featuring robotic joint surgeries, patient recovery milestones, and workshops in Ahmedabad."
         canonicalUrl="/gallery"
-        keywords="orthopaedic surgery gallery, robotic surgery photos Ahmedabad, knee surgery recovery, Dr Harshil Shah pictures"
+        keywords="orthopaedic surgery gallery, robotic surgery photos Ahmedabad, knee surgery recovery, Dr Harshil Shah pictures, Dr Harshil Shah Surgery Gallery, Knee Surgery Photos, Robotic Knee Surgery Photos, Orthopedic Surgery Gallery"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [

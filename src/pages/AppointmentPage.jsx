@@ -390,7 +390,7 @@ export default function AppointmentPage() {
         title="Book an Appointment & Contact | Dr. Harshil Shah Ahmedabad"
         description="Schedule an in-clinic consultation or second opinion review with Dr. Harshil Shah at Curis Hospitals, Ahmedabad. Call +91 93167 53985 or book online."
         canonicalUrl="/appointment"
-        keywords="orthopaedic doctor appointment Ahmedabad, Dr Harshil Shah contact, Curis Hospitals Bodakdev, knee doctor booking"
+        keywords="orthopaedic doctor appointment Ahmedabad, Dr Harshil Shah contact, Curis Hospitals Bodakdev, knee doctor booking, Orthopedic Doctor Appointment Ahmedabad, Dr Harshil Shah Appointment, Dr Harshil Shah Contact Number, Orthopedic Doctor Near Me, Orthopedic Surgeon Near Me, Knee Specialist Near Me, Joint Replacement Doctor Ahmedabad"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [

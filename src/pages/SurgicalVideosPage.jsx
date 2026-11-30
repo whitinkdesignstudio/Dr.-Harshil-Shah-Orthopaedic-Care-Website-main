@@ -439,7 +439,7 @@ export default function SurgicalVideosPage() {
         title="Operation Theatre & Surgical Videos | Dr. Harshil Shah"
         description="Watch surgical procedure videos by Dr. Harshil Shah in Ahmedabad, including robotic knee replacement, ligament reconstruction, and joint arthroscopy."
         canonicalUrl="/surgical-videos"
-        keywords="surgical videos orthopaedic, knee arthroscopy video, robotic knee replacement video, Dr Harshil Shah surgery"
+        keywords="surgical videos orthopaedic, Knee Arthroscopy Video, Robotic Knee Replacement Video, Dr Harshil Shah surgery, Orthopedic Surgery Videos, ACL Reconstruction Surgery Video, Shoulder Arthroscopy Video"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [
