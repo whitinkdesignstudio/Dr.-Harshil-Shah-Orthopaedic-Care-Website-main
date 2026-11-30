@@ -251,6 +251,11 @@ export default function AboutPage() {
   const [campIndex, setCampIndex] = useState(0);
   const [isCampTransitioning, setIsCampTransitioning] = useState(true);
   const [isCampPaused, setIsCampPaused] = useState(false);
+  const [expandedPortals, setExpandedPortals] = useState({});
+
+  const togglePortals = (id) => {
+    setExpandedPortals((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
 
   const loopedCampItems =
     campItems.length > 2 ? [...campItems, ...campItems.slice(0, 2)] : campItems;
@@ -550,17 +555,19 @@ export default function AboutPage() {
 
                   <p className="about-camp-desc">{camp.description}</p>
 
-                  {camp.link && (
+                  {(camp.link || (camp.portalLinks && camp.portalLinks.length > 0)) && (
                     <div className="about-camp-actions">
-                      <a
-                        href={camp.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="about-camp-link-btn"
-                      >
-                        {camp.linkLabel || 'View Link'}
-                        <span aria-hidden="true">↗</span>
-                      </a>
+                      {camp.link && (
+                        <a
+                          href={camp.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="about-camp-link-btn"
+                        >
+                          {camp.linkLabel || 'View Link'}
+                          <span aria-hidden="true">↗</span>
+                        </a>
+                      )}
                       {camp.secondaryLink && (
                         <a
                           href={camp.secondaryLink}
@@ -572,10 +579,21 @@ export default function AboutPage() {
                           <span aria-hidden="true">↗</span>
                         </a>
                       )}
+                      {camp.portalLinks && camp.portalLinks.length > 0 && (
+                        <button
+                          type="button"
+                          className="about-camp-link-btn about-camp-link-btn--outline"
+                          onClick={() => togglePortals(camp.id)}
+                          aria-expanded={Boolean(expandedPortals[camp.id])}
+                        >
+                          {expandedPortals[camp.id] ? 'Less' : 'More'}
+                          <span aria-hidden="true">{expandedPortals[camp.id] ? '▴' : '▾'}</span>
+                        </button>
+                      )}
                     </div>
                   )}
 
-                  {camp.portalLinks && camp.portalLinks.length > 0 && (
+                  {camp.portalLinks && camp.portalLinks.length > 0 && expandedPortals[camp.id] && (
                     <div className="about-camp-portals">
                       <span className="about-camp-portals-label">Also featured on:</span>
                       <div className="about-camp-portals-list">

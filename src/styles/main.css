@@ -33772,9 +33772,11 @@ html body * {
   border-radius: 8px;
   background: #146c72;
   color: #ffffff;
+  font-family: inherit;
   font-size: 0.87rem;
   font-weight: 700;
   text-decoration: none;
+  cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
