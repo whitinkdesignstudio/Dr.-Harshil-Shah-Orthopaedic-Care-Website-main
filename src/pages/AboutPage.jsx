@@ -87,24 +87,18 @@ const aboutFocusItems = [
 
 const campItems = [
   {
-    id: 'camp-bijainagar',
-    title: 'Orthopaedic Screening & Joint Health Camp',
-    metaLabel: 'Hospital',
-    metaValue: 'Shree P. K. V. Hospital and Research Centre',
+    id: 'media-times-of-india-skywalker',
+    title: '“Our Vision Is to Transform Knee Replacement Surgery”',
+    metaLabel: 'Publication',
+    metaValue: 'Ahmedabad Times, The Times of India · 28 Nov 2026',
     description:
-      'Community orthopaedic screening and clinical consultation camp conducted by Dr. Harshil Shah for patients suffering from knee, spine, trauma, shoulder, and hip conditions. Provided specialist clinical assessments and joint care guidance.',
+      'Featured in Ahmedabad Times (The Times of India), highlighting Curis Hospital becoming the first medical institution in western India to introduce the SkyWalker™ orthopedic robotic system with MicroPort Orthopedics. The report covers its CT-based patient-specific planning, motion-follow precision, and true medial-pivot knee philosophy for natural joint movement and recovery.',
     photos: [
       {
-        src: '/camps/bijainagar-camp-banner.webp',
-        title: 'Camp Banner & Consultation Venue',
-        subtitle: 'Dr. Harshil Shah at Shree P. K. V. Hospital, Bijainagar',
-        tag: 'Camp Banner'
-      },
-      {
-        src: '/camps/bijainagar-camp-team.webp',
-        title: 'Hospital Felicitation & Reception',
-        subtitle: 'Felicitation by hospital organizers and medical staff at Bijainagar',
-        tag: 'Community Program'
+        src: '/Media Coverage.webp',
+        title: 'Ahmedabad Times — SkyWalker™ Robotic System Coverage',
+        subtitle: 'Featured in Ahmedabad Times, The Times of India (28 Nov 2026)',
+        tag: 'Media Coverage'
       }
     ]
   },
@@ -149,18 +143,24 @@ const campItems = [
     ]
   },
   {
-    id: 'media-times-of-india-skywalker',
-    title: '“Our Vision Is to Transform Knee Replacement Surgery”',
-    metaLabel: 'Publication',
-    metaValue: 'Ahmedabad Times, The Times of India · 28 Nov 2026',
+    id: 'camp-bijainagar',
+    title: 'Orthopaedic Screening & Joint Health Camp',
+    metaLabel: 'Hospital',
+    metaValue: 'Shree P. K. V. Hospital and Research Centre',
     description:
-      'Featured in Ahmedabad Times (The Times of India), highlighting Curis Hospital becoming the first medical institution in western India to introduce the SkyWalker™ orthopedic robotic system with MicroPort Orthopedics. The report covers its CT-based patient-specific planning, motion-follow precision, and true medial-pivot knee philosophy for natural joint movement and recovery.',
+      'Community orthopaedic screening and clinical consultation camp conducted by Dr. Harshil Shah for patients suffering from knee, spine, trauma, shoulder, and hip conditions. Provided specialist clinical assessments and joint care guidance.',
     photos: [
       {
-        src: '/Media Coverage.webp',
-        title: 'Ahmedabad Times — SkyWalker™ Robotic System Coverage',
-        subtitle: 'Featured in Ahmedabad Times, The Times of India (28 Nov 2026)',
-        tag: 'Media Coverage'
+        src: '/camps/bijainagar-camp-banner.webp',
+        title: 'Camp Banner & Consultation Venue',
+        subtitle: 'Dr. Harshil Shah at Shree P. K. V. Hospital, Bijainagar',
+        tag: 'Camp Banner'
+      },
+      {
+        src: '/camps/bijainagar-camp-team.webp',
+        title: 'Hospital Felicitation & Reception',
+        subtitle: 'Felicitation by hospital organizers and medical staff at Bijainagar',
+        tag: 'Community Program'
       }
     ]
   }
@@ -248,61 +248,11 @@ export default function AboutPage() {
   const [selectedExperience, setSelectedExperience] = useState(0);
   const [activeCampPhoto, setActiveCampPhoto] = useState(null);
   const [currentPhilosophyIndex, setCurrentPhilosophyIndex] = useState(0);
-  const [campIndex, setCampIndex] = useState(0);
-  const [isCampTransitioning, setIsCampTransitioning] = useState(true);
-  const [isCampPaused, setIsCampPaused] = useState(false);
   const [expandedPortals, setExpandedPortals] = useState({});
 
   const togglePortals = (id) => {
     setExpandedPortals((prev) => ({ ...prev, [id]: !prev[id] }));
   };
-
-  const loopedCampItems =
-    campItems.length > 2 ? [...campItems, ...campItems.slice(0, 2)] : campItems;
-
-  useEffect(() => {
-    if (campItems.length <= 2 || isCampPaused || activeCampPhoto) return;
-
-    const timer = setInterval(() => {
-      setIsCampTransitioning(true);
-      setCampIndex((prev) => (prev >= campItems.length ? campItems.length : prev + 1));
-    }, 4500);
-
-    return () => clearInterval(timer);
-  }, [isCampPaused, activeCampPhoto]);
-
-  const handleCampTransitionEnd = (e) => {
-    if (e.target !== e.currentTarget) return;
-    if (campIndex >= campItems.length) {
-      setIsCampTransitioning(false);
-      setCampIndex(0);
-    }
-  };
-
-  const nextCamp = () => {
-    if (campItems.length <= 2) return;
-    setIsCampTransitioning(true);
-    setCampIndex((prev) => (prev >= campItems.length ? campItems.length : prev + 1));
-  };
-
-  const prevCamp = () => {
-    if (campItems.length <= 2) return;
-    if (campIndex <= 0) {
-      setIsCampTransitioning(false);
-      setCampIndex(campItems.length);
-      requestAnimationFrame(() => {
-        requestAnimationFrame(() => {
-          setIsCampTransitioning(true);
-          setCampIndex(campItems.length - 1);
-        });
-      });
-      return;
-    }
-    setIsCampTransitioning(true);
-    setCampIndex((prev) => prev - 1);
-  };
-
-  const displayCampIndex = ((campIndex % campItems.length) + campItems.length) % campItems.length;
 
   const prevPhilosophy = () => {
     setCurrentPhilosophyIndex((prev) => (prev === 0 ? aboutFocusItems.length - 1 : prev - 1));
@@ -524,18 +474,9 @@ export default function AboutPage() {
         <div className="shell">
           <h2 className="section-title">Media Coverage &amp; Public Awareness</h2>
 
-          <div
-            className="about-camp-viewport"
-            onMouseEnter={() => setIsCampPaused(true)}
-            onMouseLeave={() => setIsCampPaused(false)}
-          >
-            <div
-              className={`about-camp-container ${isCampTransitioning ? 'is-transitioning' : ''}`}
-              style={{ '--camp-index': campIndex }}
-              onTransitionEnd={handleCampTransitionEnd}
-            >
-              {loopedCampItems.map((camp, idx) => (
-                <article key={`${camp.id}-${idx}`} className="about-camp-box">
+          <div className="about-camp-container">
+            {campItems.map((camp) => (
+              <article key={camp.id} className="about-camp-box">
                 {/* Top/Left: Auto-playing Image Slideshow */}
                 <div className="about-camp-left">
                   <CampSlideshow
@@ -614,32 +555,7 @@ export default function AboutPage() {
                 </div>
               </article>
             ))}
-            </div>
           </div>
-
-          {campItems.length > 2 && (
-            <div className="about-camp-nav" aria-label="Media coverage navigation">
-              <button
-                type="button"
-                className="about-camp-nav-btn"
-                onClick={prevCamp}
-                aria-label="Previous media coverage card"
-              >
-                ‹
-              </button>
-              <span className="about-camp-nav-counter">
-                {displayCampIndex + 1} / {campItems.length}
-              </span>
-              <button
-                type="button"
-                className="about-camp-nav-btn"
-                onClick={nextCamp}
-                aria-label="Next media coverage card"
-              >
-                ›
-              </button>
-            </div>
-          )}
         </div>
       </section>
 
