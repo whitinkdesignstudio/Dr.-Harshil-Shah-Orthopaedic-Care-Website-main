@@ -387,6 +387,13 @@ export default function TreatmentsPage() {
                 </svg>
                 <span>Hip Guide (PDF)</span>
               </a>
+              <Link
+                to="/treatments/avn-joint-preservation"
+                className="treatment-brochure-quicklink"
+                title="Explore Non-Surgical AVN Hip Preservation"
+              >
+                <span>Non-Surgical AVN Care &rarr;</span>
+              </Link>
             </div>
           </div>
         </div>

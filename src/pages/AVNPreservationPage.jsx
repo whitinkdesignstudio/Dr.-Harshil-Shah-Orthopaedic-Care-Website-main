@@ -7,7 +7,7 @@ const AVN_CLINICAL_FAQS = [
   {
     id: 'avn-faq-1',
     question: 'Can Avascular Necrosis (AVN) be treated without undergoing hip replacement?',
-    answer: 'Yes. In its early stages (Ficat-Arlet Stages 1 and 2), before structural collapse of the femoral head occurs, AVN can often be successfully managed without total hip replacement. Dr. Harshil Shah provides evidence-based medical management (bisphosphonate therapy pioneered by Dr. Sanjay Agarwala) and minimally invasive biological procedures such as core decompression with BMAC (regenerative therapy) to halt bone death and preserve your native hip joint.'
+    answer: 'Yes. In its early stages (Ficat-Arlet Stages 1 and 2), before structural collapse of the femoral head occurs, AVN can be successfully managed without total hip replacement. Dr. Harshil Shah provides an evidence-based non-surgical protocol combining repurposed Bisphosphonates and Teriparatide (lasting 1.5 to 2 years with up to 95% success in Stage 2) as well as minimally invasive biological procedures such as core decompression with BMAC when indicated, helping young patients avoid or delay hip replacement.'
   },
   {
     id: 'avn-faq-2',
@@ -16,8 +16,13 @@ const AVN_CLINICAL_FAQS = [
   },
   {
     id: 'avn-faq-3',
-    question: 'What is the Bisphosphonate medical protocol for early AVN?',
-    answer: 'Pioneered by Dr. Sanjay Agarwala at P. D. Hinduja Hospital, Mumbai (where Dr. Harshil Shah completed fellowship training), this protocol uses oral or intravenous bisphosphonates (such as Alendronate or Zoledronic Acid). These medications temporarily inhibit osteoclastic bone resorption, protecting the internal bone scaffolding while allowing natural bone remodeling and new capillary formation.'
+    question: 'What is the Bisphosphonate & Teriparatide non-surgical protocol for early AVN?',
+    answer: 'Building on the landmark medical protocol pioneered by Dr. Sanjay Agarwala at P. D. Hinduja Hospital, Mumbai, this non-surgical treatment uses the repurposed combination of Bisphosphonates (to halt osteoclastic bone breakdown) and Teriparatide (to stimulate new bone formation). The treatment course typically lasts 1.5 to 2 years and achieves up to a 95% joint-preservation success rate in Stage 2 AVN, helping young patients avoid or significantly delay hip replacement.'
+  },
+  {
+    id: 'avn-faq-7',
+    question: 'Are these medicines safe, and what precautions are needed during treatment?',
+    answer: 'Both Bisphosphonates and Teriparatide are well-tolerated with minimal side effects such as mild gastric upset or nausea. Rarely (around 1% of cases), jaw osteonecrosis can occur, so we recommend a routine 6-monthly dental check-up during treatment. Because there are no clinical studies confirming safety or harm during pregnancy, we advise against taking this medication if you are pregnant or planning pregnancy.'
   },
   {
     id: 'avn-faq-4',
@@ -50,19 +55,25 @@ export default function AVNPreservationPage() {
   return (
     <div className="avn-page-wrapper">
       <SEO
-        title="AVN Early-Stage Joint Preservation | Dr. Harshil Shah"
-        description="Preserve your natural hip joint and avoid total hip replacement with early AVN diagnosis, medical bisphosphonate therapy, and core decompression with BMAC in Ahmedabad."
+        title="Non-Surgical AVN Hip Treatment (Bisphosphonates & Teriparatide) | Dr. Harshil Shah"
+        description="Avoid or delay hip replacement at a young age with Dr. Harshil Shah's non-surgical AVN hip treatment using repurposed Bisphosphonates and Teriparatide (1.5–2 years, 95% success in Stage 2) in Ahmedabad."
         canonicalUrl="/treatments/avn-joint-preservation"
-        keywords="AVN hip treatment, avascular necrosis joint preservation, Dr Sanjay Agarwala AVN protocol, Dr Harshil Shah hip specialist Ahmedabad, core decompression BMAC hip, Steroid Induced AVN Hip, AVN Hip Treatment in Ahmedabad, Avascular Necrosis Treatment in Ahmedabad, AVN Hip Surgery, Core Decompression Surgery in Ahmedabad, Hip Joint Pain Treatment"
+        keywords="Non-Surgical AVN Hip Treatment, Bisphosphonates and Teriparatide for AVN, AVN Hip Treatment Ahmedabad, Avascular Necrosis Joint Preservation, Stage 2 AVN Treatment, Dr Sanjay Agarwala AVN Protocol, Dr Harshil Shah Hip Specialist Ahmedabad, Avoid Hip Replacement AVN, Steroid Induced AVN Hip"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [
             {
               '@type': 'MedicalWebPage',
-              name: 'Avascular Necrosis (AVN) Early-Stage Joint Preservation',
-              description: 'Comprehensive clinical guide and treatment pathways for preserving the natural hip joint in early-stage avascular necrosis without joint replacement.',
+              name: 'Non-Surgical Avascular Necrosis (AVN) of Hip Joint Preservation',
+              description: 'Evidence-based non-surgical AVN hip correction using repurposed Bisphosphonates and Teriparatide over 1.5 to 2 years with 95% success in Stage 2.',
               url: 'https://www.drharshilshah.com/treatments/avn-joint-preservation',
-              specialty: 'Orthopaedic Surgery'
+              specialty: 'Orthopaedic Surgery',
+              about: [
+                'Avascular Necrosis of Hip',
+                'Bisphosphonates Therapy',
+                'Teriparatide Therapy',
+                'Non-Surgical Hip Preservation'
+              ]
             },
             {
               '@type': 'FAQPage',
@@ -103,50 +114,215 @@ export default function AVNPreservationPage() {
       />
 
       {/* =========================================================================
-          1. HERO & CLINICAL OVERVIEW (Matches HomePage clean typography & palette)
+          1. HERO & CLINICAL OVERVIEW (2-Column Layout with Doctor Portrait)
           ========================================================================= */}
       <section className="avn-intro-section" aria-label="AVN Joint Preservation Overview">
         <div className="mock-shell">
-          {/* Breadcrumbs */}
+          <div className="avn-hero-grid">
+            <div className="avn-hero-left">
+              <h1 className="avn-hero-title-main">
+                <span className="avn-hero-title-line">Avascular Necrosis (AVN) of the Hip:</span>{' '}
+                <span>Non-Surgical Joint Preservation</span>
+              </h1>
 
+              <p className="avn-hero-lead-text">
+                Repurposed medical therapy combining <strong>Bisphosphonates and Teriparatide</strong> to halt bone necrosis, preserve your natural hip joint, and <strong>avoid or delay total hip replacement</strong> at a young age.
+              </p>
 
+              {/* Key Clinical Outcomes Strip */}
+              <div className="avn-stats-strip" role="list" aria-label="Key Treatment Highlights">
+                <div className="avn-stat-item" role="listitem">
+                  <div className="avn-stat-top">
+                    <span className="avn-stat-value">95%</span>
+                    <span className="avn-stat-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="m9 12 2 2 4-4" />
+                      </svg>
+                    </span>
+                  </div>
+                  <span className="avn-stat-label">Success Rate in Stage 2 AVN</span>
+                </div>
 
+                <div className="avn-stat-item" role="listitem">
+                  <div className="avn-stat-top">
+                    <span className="avn-stat-value">1.5 – 2 Yrs</span>
+                    <span className="avn-stat-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" />
+                        <path d="M16 2v4M8 2v4M3 10h18" />
+                      </svg>
+                    </span>
+                  </div>
+                  <span className="avn-stat-label">Structured Non-Surgical Course</span>
+                </div>
 
-          <h1 className="avn-hero-title-main">
-            Avascular Necrosis (AVN) of the Hip: <br />
-            <span>Early-Stage Joint Preservation</span>
-          </h1>
+                <div className="avn-stat-item" role="listitem">
+                  <div className="avn-stat-top">
+                    <span className="avn-stat-value">Joint Saved</span>
+                    <span className="avn-stat-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        <path d="m9 12 2 2 4-4" />
+                      </svg>
+                    </span>
+                  </div>
+                  <span className="avn-stat-label">Avoids or Delays Hip Replacement</span>
+                </div>
+              </div>
 
+              {/* Fellowship Heritage Callout (Dr. Sanjay Agarwala reference) */}
+              <div className="avn-heritage-card">
+                <div className="avn-heritage-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                </div>
+                <div className="avn-heritage-text">
+                  <div className="avn-heritage-head">
+                    <strong>Clinical Fellowship Heritage</strong>
+                    <span className="avn-heritage-pill">P. D. Hinduja Hospital, Mumbai</span>
+                  </div>
+                  <p>
+                    Dr. Harshil Shah completed his fellowship training in joint replacement and preservation at <strong>P. D. Hinduja Hospital, Mumbai under Dr. Sanjay Agarwala</strong>, the pioneer who established the landmark medical protocol (bisphosphonate therapy) for non-surgical joint preservation in avascular necrosis.
+                  </p>
+                </div>
+              </div>
 
+              {/* Action Buttons */}
+              <div className="avn-hero-action-buttons">
+                <Link to="/appointment" className="mock-btn-primary">
+                  <span>Book a Consultation</span>
+                  <span className="mock-btn-primary-arrow">&rarr;</span>
+                </Link>
 
-          {/* Fellowship Heritage Callout (Dr. Sanjay Agarwala reference) */}
-          <div className="avn-heritage-card">
+                <a
+                  href="https://wa.me/919316753985?text=Hello%20Dr.%20Harshil%20Shah,%20I%20have%20an%20MRI%20report%20for%20AVN%20hip%20and%20would%20like%20a%20joint%20preservation%20consultation."
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mock-btn-whatsapp"
+                >
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style={{ flexShrink: 0 }}>
+                    <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.02c-.24.68-1.39 1.3-1.92 1.38-.5.08-1.14.11-3.66-.93-3.23-1.33-5.32-4.6-5.48-4.82-.16-.22-1.32-1.75-1.32-3.34 0-1.59.83-2.37 1.12-2.7.29-.33.64-.41.85-.41.21 0 .43 0 .61.01.2.01.47-.08.73.55.27.64.91 2.22.99 2.38.08.16.14.36.03.58-.11.22-.16.36-.33.55-.16.2-.35.44-.5.59-.16.16-.33.33-.14.66.19.33.84 1.38 1.8 2.24 1.24 1.1 2.28 1.44 2.61 1.6.33.16.52.14.72-.09.2-.23.83-.97 1.05-1.3.22-.33.44-.28.74-.16.3.11 1.93.91 2.26 1.07.33.16.55.25.63.38.08.14.08.8-.16 1.48z" />
+                  </svg>
+                  <span>Share MRI on WhatsApp</span>
+                </a>
+              </div>
+            </div>
 
-            <div className="avn-heritage-text">
-              <p>
-                <strong>Clinical Fellowship Heritage:</strong> Dr. Harshil Shah completed his fellowship training in joint replacement and preservation at <strong>P. D. Hinduja Hospital, Mumbai under Dr. Sanjay Agarwala</strong>, the pioneer who established the landmark medical protocol (bisphosphonate therapy) for non-surgical joint preservation in avascular necrosis.
+            {/* Right: Doctor Portrait Card */}
+            <div className="avn-hero-right">
+              <div className="avn-hero-doctor-card">
+                <img
+                  src="/profile2.webp"
+                  alt="Dr. Harshil Shah - Fellowship-Trained Joint Preservation Specialist"
+                  className="avn-hero-doctor-img"
+                />
+                <div className="avn-hero-doctor-badge">
+                  <strong>Dr. Harshil Shah</strong>
+                  <span>Fellowship-Trained Joint Preservation Specialist</span>
+                  <small>P. D. Hinduja Hospital, Mumbai &bull; Under Dr. Sanjay Agarwala</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================================
+          1B. BASIC PATHOLOGY & X-RAY VISUALS (AVN Hip vs Normal Hip)
+          ========================================================================= */}
+      <section className="avn-pathology-section" id="pathology" aria-label="Basic Pathology and X-ray Comparison">
+        <div className="mock-shell">
+          <div className="mock-section-header" style={{ alignItems: 'flex-start', textAlign: 'left' }}>
+            <div className="mock-section-header-left" style={{ textAlign: 'left', alignItems: 'flex-start', marginLeft: 0 }}>
+              <h2 className="mock-title" style={{ textAlign: 'left', marginLeft: 0 }}>
+                Understanding AVN Pathology &amp; X-ray Changes
+              </h2>
+              <p className="mock-subtitle" style={{ textAlign: 'left', marginLeft: 0 }}>
+                Avascular necrosis (osteonecrosis) occurs when blood flow to the ball of the hip joint (femoral head) is disrupted. Understanding how the bone weakens helps explain why early medical intervention is so effective.
               </p>
             </div>
           </div>
 
-          {/* Action Buttons (Matches HomePage buttons) */}
-          <div className="avn-hero-action-buttons">
-            <Link to="/appointment" className="mock-btn-primary">
-              <span>Book a Consultation</span>
-              <span className="mock-btn-primary-arrow">&rarr;</span>
-            </Link>
+          <div className="avn-pathology-layout">
+            {/* Left: Basic Pathology Steps */}
+            <div className="avn-pathology-card">
+              <div className="avn-pathology-header">
+                <span className="avn-pathology-header-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                    <rect x="8" y="2" width="8" height="4" rx="1" />
+                    <path d="M9 12h6M9 16h6" />
+                  </svg>
+                </span>
+                <h3 className="avn-pathology-subtitle">Basic Pathology of Hip AVN</h3>
+              </div>
+              <ol className="avn-pathology-steps">
+                <li>
+                  <span className="avn-step-num-badge">1</span>
+                  <div>
+                    <strong>1. Microvascular Blood Supply Interruption:</strong>
+                    <span> Blood vessels supplying the femoral head become blocked or compressed (often due to steroids, alcohol, or trauma), cutting off oxygen and nutrients.</span>
+                  </div>
+                </li>
+                <li>
+                  <span className="avn-step-num-badge">2</span>
+                  <div>
+                    <strong>2. Bone Cell Ischemia &amp; Necrosis:</strong>
+                    <span> Without adequate blood flow, osteocytes (living bone cells) and bone marrow tissue begin to die in the weight-bearing dome of the hip.</span>
+                  </div>
+                </li>
+                <li>
+                  <span className="avn-step-num-badge">3</span>
+                  <div>
+                    <strong>3. Unbalanced Bone Resorption:</strong>
+                    <span> As the body attempts to clear dead tissue, osteoclast cells break down weakened bone faster than new bone can rebuild.</span>
+                  </div>
+                </li>
+                <li>
+                  <span className="avn-step-num-badge">4</span>
+                  <div>
+                    <strong>4. How Medical Therapy Intervenes:</strong>
+                    <span> <strong>Bisphosphonates</strong> slow down destructive bone resorption to protect the internal scaffold, while <strong>Teriparatide</strong> actively stimulates new bone formation—allowing natural healing from AVN back toward a stable, functional hip.</span>
+                  </div>
+                </li>
+              </ol>
+            </div>
 
-            <a
-              href="https://wa.me/919316753985?text=Hello%20Dr.%20Harshil%20Shah,%20I%20have%20an%20MRI%20report%20for%20AVN%20hip%20and%20would%20like%20a%20joint%20preservation%20consultation."
-              target="_blank"
-              rel="noreferrer"
-              className="mock-btn-whatsapp"
-            >
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style={{ flexShrink: 0 }}>
-                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.02c-.24.68-1.39 1.3-1.92 1.38-.5.08-1.14.11-3.66-.93-3.23-1.33-5.32-4.6-5.48-4.82-.16-.22-1.32-1.75-1.32-3.34 0-1.59.83-2.37 1.12-2.7.29-.33.64-.41.85-.41.21 0 .43 0 .61.01.2.01.47-.08.73.55.27.64.91 2.22.99 2.38.08.16.14.36.03.58-.11.22-.16.36-.33.55-.16.2-.35.44-.5.59-.16.16-.33.33-.14.66.19.33.84 1.38 1.8 2.24 1.24 1.1 2.28 1.44 2.61 1.6.33.16.52.14.72-.09.2-.23.83-.97 1.05-1.3.22-.33.44-.28.74-.16.3.11 1.93.91 2.26 1.07.33.16.55.25.63.38.08.14.08.8-.16 1.48z" />
-              </svg>
-              <span>Share MRI on WhatsApp</span>
-            </a>
+            {/* Right: X-ray Visual Comparison (AVN in Hip vs Normal Hip) */}
+            <div className="avn-xray-grid">
+              <figure className="avn-xray-card is-avn">
+                <div className="avn-xray-img-wrap">
+                  <img
+                    src="/images/avn/avn-hip-xray.jpg"
+                    alt="Pelvic X-ray showing Avascular Necrosis (AVN) of the hip with femoral head sclerosis and cystic changes"
+                    loading="lazy"
+                  />
+                  <span className="avn-xray-badge is-avn">AVN in Hip</span>
+                </div>
+                <figcaption className="avn-xray-caption">
+                  <strong>Affected Hip (AVN)</strong>
+                  <span>Shows patchy sclerosis, cyst-like radiolucencies, and early contour irregularity of the femoral head due to impaired blood supply.</span>
+                </figcaption>
+              </figure>
+
+              <figure className="avn-xray-card is-normal">
+                <div className="avn-xray-img-wrap">
+                  <img
+                    src="/images/avn/normal-hip-xray.jpg"
+                    alt="Pelvic X-ray showing a normal healthy hip joint with a smooth spherical femoral head"
+                    loading="lazy"
+                  />
+                  <span className="avn-xray-badge is-normal">Normal Hip</span>
+                </div>
+                <figcaption className="avn-xray-caption">
+                  <strong>Normal Hip (Preservation Goal)</strong>
+                  <span>Smooth, round femoral head with uniform bone density and well-preserved joint space—the structural goal of early non-surgical treatment.</span>
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </section>
@@ -168,64 +344,68 @@ export default function AVNPreservationPage() {
 
 
 
-          {/* 4-Stage Matrix (Consistent with HomePage design system) */}
-          <div className="avn-stages-row">
-            {/* Stage 1 */}
-            <div className="avn-stage-box is-preservation">
-              <div className="avn-stage-box-header">
-                <span className="avn-stage-step-num">01</span>
+          {/* 4-Stage Non-Card Uniform Progression List */}
+          <div className="avn-stages-timeline">
+            <div className="avn-stage-row">
+              <div className="avn-stage-row-meta">
+                <span className="avn-stage-step-num">Stage 01</span>
                 <span className="avn-stage-pill-tag">Pre-Collapse</span>
               </div>
-              <h3 className="avn-stage-box-title">Normal X-ray, Positive MRI</h3>
-              <p className="avn-stage-box-desc">
-                Bone marrow edema and cellular ischemia are present, while the femoral head retains its completely spherical shape.
-              </p>
-              <div className="avn-stage-box-status">
-                Preservation Candidate: Medical Protocol
+              <div className="avn-stage-row-body">
+                <h3 className="avn-stage-box-title">Normal X-ray, Positive MRI</h3>
+                <p className="avn-stage-box-desc">
+                  Bone marrow edema and cellular ischemia are present, while the femoral head retains its completely spherical shape.
+                </p>
+              </div>
+              <div className="avn-stage-row-status">
+                Medical Protocol (Bisphosphonates + Teriparatide)
               </div>
             </div>
 
-            {/* Stage 2 */}
-            <div className="avn-stage-box is-preservation">
-              <div className="avn-stage-box-header">
-                <span className="avn-stage-step-num">02</span>
+            <div className="avn-stage-row">
+              <div className="avn-stage-row-meta">
+                <span className="avn-stage-step-num">Stage 02</span>
                 <span className="avn-stage-pill-tag">Pre-Collapse</span>
               </div>
-              <h3 className="avn-stage-box-title">Bone Sclerosis &amp; Cysts</h3>
-              <p className="avn-stage-box-desc">
-                Demarcation lines and sclerosis appear on imaging, but the articular surface of the bone has not collapsed.
-              </p>
-              <div className="avn-stage-box-status">
-                Preservation Candidate: Medical + Core Decompression
+              <div className="avn-stage-row-body">
+                <h3 className="avn-stage-box-title">Bone Sclerosis &amp; Cysts</h3>
+                <p className="avn-stage-box-desc">
+                  Demarcation lines and sclerosis appear on imaging, while the articular surface of the femoral head remains intact.
+                </p>
+              </div>
+              <div className="avn-stage-row-status">
+                95% Preservation Success (Medical + BMAC)
               </div>
             </div>
 
-            {/* Stage 3 */}
-            <div className="avn-stage-box">
-              <div className="avn-stage-box-header">
-                <span className="avn-stage-step-num">03</span>
+            <div className="avn-stage-row">
+              <div className="avn-stage-row-meta">
+                <span className="avn-stage-step-num">Stage 03</span>
                 <span className="avn-stage-pill-tag">Early Collapse</span>
               </div>
-              <h3 className="avn-stage-box-title">Subchondral Crescent Sign</h3>
-              <p className="avn-stage-box-desc">
-                Micro-fractures under the joint cartilage result in initial flattening of the femoral head and articular step-off.
-              </p>
-              <div className="avn-stage-box-status is-advanced">
-                Selective / Case-by-Case Assessment
+              <div className="avn-stage-row-body">
+                <h3 className="avn-stage-box-title">Subchondral Crescent Sign</h3>
+                <p className="avn-stage-box-desc">
+                  Micro-fractures under the joint cartilage lead to early flattening of the femoral head and articular step-off.
+                </p>
+              </div>
+              <div className="avn-stage-row-status">
+                Selective Case-by-Case Joint Assessment
               </div>
             </div>
 
-            {/* Stage 4 */}
-            <div className="avn-stage-box">
-              <div className="avn-stage-box-header">
-                <span className="avn-stage-step-num">04</span>
+            <div className="avn-stage-row">
+              <div className="avn-stage-row-meta">
+                <span className="avn-stage-step-num">Stage 04</span>
                 <span className="avn-stage-pill-tag">Advanced</span>
               </div>
-              <h3 className="avn-stage-box-title">Secondary Osteoarthritis</h3>
-              <p className="avn-stage-box-desc">
-                Loss of joint sphericity, joint space narrowing, severe bone friction, and restricted, painful walking.
-              </p>
-              <div className="avn-stage-box-status is-advanced">
+              <div className="avn-stage-row-body">
+                <h3 className="avn-stage-box-title">Secondary Osteoarthritis</h3>
+                <p className="avn-stage-box-desc">
+                  Loss of joint sphericity, joint space narrowing, bone friction, and restricted, painful hip movement.
+                </p>
+              </div>
+              <div className="avn-stage-row-status">
                 Total Hip Replacement Recommended
               </div>
             </div>
@@ -252,9 +432,9 @@ export default function AVNPreservationPage() {
             {/* Pillar 1: Medical Protocol */}
             <div className="avn-pathway-card">
 
-              <h3 className="avn-pathway-card-title">1. Bisphosphonate Medical Therapy</h3>
+              <h3 className="avn-pathway-card-title">1. Bisphosphonates &amp; Teriparatide</h3>
               <p className="avn-pathway-card-desc">
-                A structured non-surgical protocol using targeted bisphosphonates (oral Alendronate or annual Zoledronic acid) to temporarily suppress osteoclastic resorption.
+                A repurposed non-surgical protocol combining Bisphosphonates and Teriparatide over <strong>1.5 to 2 years</strong> to halt bone breakdown and stimulate healthy bone regeneration.
               </p>
 
               <ul className="mock-checklist" style={{ margin: 0 }}>
@@ -262,19 +442,19 @@ export default function AVNPreservationPage() {
                   <span className="mock-check-icon">
                     <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
                   </span>
-                  <span>Protects internal bone structure while bone tissue heals.</span>
+                  <span><strong>95% success rate in Stage 2 AVN</strong> when started before collapse.</span>
+                </li>
+                <li className="mock-checklist-item">
+                  <span className="mock-check-icon">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                  <span>Helps young patients avoid or significantly delay hip replacement.</span>
                 </li>
                 <li className="mock-checklist-item">
                   <span className="mock-check-icon">
                     <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
                   </span>
                   <span>Significant pain reduction typically observed within 4 to 8 weeks.</span>
-                </li>
-                <li className="mock-checklist-item">
-                  <span className="mock-check-icon">
-                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
-                  </span>
-                  <span>Supports long-term joint survival in Stage 1 and 2 hips.</span>
                 </li>
               </ul>
             </div>
@@ -342,6 +522,47 @@ export default function AVNPreservationPage() {
       </section>
 
       {/* =========================================================================
+          3B. MEDICATION SAFETY, SIDE EFFECTS & PRECAUTIONS
+          ========================================================================= */}
+      <section className="avn-safety-section" id="safety" aria-label="Medication Safety and Precautions">
+        <div className="mock-shell">
+          <div className="mock-section-header" style={{ alignItems: 'flex-start', textAlign: 'left' }}>
+            <div className="mock-section-header-left" style={{ textAlign: 'left', alignItems: 'flex-start', marginLeft: 0 }}>
+              <h2 className="mock-title" style={{ textAlign: 'left', marginLeft: 0 }}>
+                Medication Safety, Side Effects &amp; Precautions
+              </h2>
+              <p className="mock-subtitle" style={{ textAlign: 'left', marginLeft: 0 }}>
+                Our non-surgical AVN medicines are well-established and safe for long-term use under orthopaedic supervision, with clear preventive guidelines.
+              </p>
+            </div>
+          </div>
+
+          <div className="avn-safety-grid">
+            <div className="avn-safety-card">
+              <h3 className="avn-safety-title">Minimal Side Effects</h3>
+              <p className="avn-safety-text">
+                Both Bisphosphonates and Teriparatide are completely safe for most patients, with no to minimal side effects such as mild gastric upset or occasional nausea.
+              </p>
+            </div>
+
+            <div className="avn-safety-card">
+              <h3 className="avn-safety-title">6-Monthly Dental Check-up</h3>
+              <p className="avn-safety-text">
+                Approximately 1% of cases may carry a rare risk of jaw osteonecrosis. As a proactive safeguard, we recommend a routine <strong>dental check-up every 6 months</strong> throughout your treatment.
+              </p>
+            </div>
+
+            <div className="avn-safety-card">
+              <h3 className="avn-safety-title">Not Advised in Pregnancy</h3>
+              <p className="avn-safety-text">
+                There are currently no clinical papers establishing either safety or harmful effects of these medicines during pregnancy. Therefore, we advise <strong>not taking this treatment while pregnant</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================================
           4. COMPARISON MATRIX (Preservation vs Replacement)
           ========================================================================= */}
       <section className="avn-matrix-section" id="comparison" aria-label="Joint Preservation vs Replacement">
@@ -377,7 +598,7 @@ export default function AVNPreservationPage() {
                 </tr>
                 <tr>
                   <td><strong>Clinical Approach</strong></td>
-                  <td className="avn-table-highlight-col">Bisphosphonate medical protocol + Core decompression with BMAC</td>
+                  <td className="avn-table-highlight-col">Bisphosphonates + Teriparatide (1.5–2 yrs) / Core decompression with BMAC</td>
                   <td>Muscle-sparing robotic or direct anterior total hip arthroplasty</td>
                 </tr>
                 <tr>
@@ -413,10 +634,8 @@ export default function AVNPreservationPage() {
 
           <div className="avn-risks-grid">
             <div className="avn-risk-card">
-              <div className="avn-risk-icon-box">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M10.5 20.5 3 13a4.95 4.95 0 1 1 7-7l7.5 7.5a4.95 4.95 0 1 1-7 7Z" />
-                </svg>
+              <div className="avn-risk-img-box">
+                <img src="/images/avn/risk-steroids.jpg" alt="Corticosteroid medication icon" loading="lazy" />
               </div>
               <div>
                 <strong className="avn-risk-title">Corticosteroid Use (Post-COVID / Autoimmune)</strong>
@@ -425,10 +644,8 @@ export default function AVNPreservationPage() {
             </div>
 
             <div className="avn-risk-card">
-              <div className="avn-risk-icon-box">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                </svg>
+              <div className="avn-risk-img-box">
+                <img src="/images/avn/risk-alcohol.jpg" alt="Alcohol consumption risk icon" loading="lazy" />
               </div>
               <div>
                 <strong className="avn-risk-title">Alcohol Consumption</strong>
@@ -437,10 +654,8 @@ export default function AVNPreservationPage() {
             </div>
 
             <div className="avn-risk-card">
-              <div className="avn-risk-icon-box">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                </svg>
+              <div className="avn-risk-img-box">
+                <img src="/images/avn/risk-trauma.jpg" alt="Hip trauma and fracture icon" loading="lazy" />
               </div>
               <div>
                 <strong className="avn-risk-title">Previous Hip Trauma or Dislocation</strong>
@@ -449,10 +664,8 @@ export default function AVNPreservationPage() {
             </div>
 
             <div className="avn-risk-card">
-              <div className="avn-risk-icon-box">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
-                </svg>
+              <div className="avn-risk-img-box">
+                <img src="/images/avn/risk-groin-pain.svg" alt="Deep groin and hip pain icon" loading="lazy" />
               </div>
               <div>
                 <strong className="avn-risk-title">Deep Groin or Buttock Pain</strong>
