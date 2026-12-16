@@ -1,19 +1,16 @@
 # Robots.txt for Dr. Harshil Shah - Orthopaedic Surgeon
-# Aligned with SEO, AEO & GEO Master SOP (October 2026)
+# Aligned with SEO, AEO & GEO Master SOP — Full AI Search & Crawler Visibility
 
 User-agent: *
 Allow: /
 
-# Sitemap Location
+# Sitemap & LLM Index Locations
 Sitemap: https://www.drharshilshah.com/sitemap.xml
 
 # -------------------------------------------------------------
-# AI Search & Retrieval Crawlers (Explicitly Allowed for GEO)
+# Anthropic / Claude Crawlers (Explicitly Allowed)
 # -------------------------------------------------------------
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
+User-agent: ClaudeBot
 Allow: /
 
 User-agent: Claude-SearchBot
@@ -22,26 +19,47 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
+User-agent: anthropic-ai
+Allow: /
+
+# -------------------------------------------------------------
+# OpenAI / ChatGPT Crawlers (Explicitly Allowed)
+# -------------------------------------------------------------
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# -------------------------------------------------------------
+# Google / Gemini Crawlers (Explicitly Allowed)
+# -------------------------------------------------------------
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# -------------------------------------------------------------
+# Perplexity, Apple & Other AI Crawlers (Explicitly Allowed)
+# -------------------------------------------------------------
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: Perplexity-User
 Allow: /
 
-# -------------------------------------------------------------
-# Model Training Crawlers (Restricted per SOP Guidelines)
-# -------------------------------------------------------------
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
+User-agent: Applebot
+Allow: /
 
 User-agent: Applebot-Extended
-Disallow: /
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
