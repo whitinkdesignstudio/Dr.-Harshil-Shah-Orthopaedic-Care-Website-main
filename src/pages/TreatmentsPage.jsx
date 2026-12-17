@@ -124,6 +124,7 @@ export default function TreatmentsPage() {
         title="Orthopaedic Treatments | Dr. Harshil Shah Ahmedabad"
         description="Explore specialist orthopaedic treatments by Dr. Harshil Shah in Ahmedabad: robotic knee replacement, hip replacement, arthroscopy, and sports injury care."
         canonicalUrl="/treatments"
+        ogImage="https://www.drharshilshah.com/galleri/Treatment-banner-pc.webp"
         keywords="robotic knee replacement Ahmedabad, hip replacement surgery, shoulder arthroscopy, ACL reconstruction Gujarat, sports injury doctor, Orthopedic Treatments in Ahmedabad, Robotic Knee Replacement in Ahmedabad, Knee Replacement Surgery in Ahmedabad, Hip Replacement Surgery in Ahmedabad, Shoulder Arthroscopy in Ahmedabad, ACL Reconstruction in Ahmedabad, Sports Injury Treatment in Ahmedabad, Knee Arthritis Treatment in Ahmedabad"
         schema={{
           '@context': 'https://schema.org',
@@ -166,26 +167,48 @@ export default function TreatmentsPage() {
           ]
         }}
       />
-      {/* Hero Banner */}
-      {/* Hero Banner */}
-      <section className="treatment-hero-image-banner" aria-label="Treatments Hero Banner" style={{ width: '100%', lineHeight: 0, overflow: 'hidden' }}>
+      {/* Hero Banner with Live-HTML Overlay */}
+      <section className="treatment-hero-image-banner hero-overlay-section" aria-label="Treatments Hero Banner" style={{ overflow: 'hidden' }}>
         <picture style={{ display: 'block', width: '100%' }}>
-          <source media="(max-width: 768px)" srcSet="/galleri/treatmentpage-phone-banner.webp" />
+          <source media="(max-width: 768px)" srcSet="/galleri/treatmentpage-phone-banner.webp" width="742" height="1024" />
           <img
             src="/galleri/Treatment-banner-pc.webp"
-            alt="Care Focused on Better Movement and Recovery - Dr. Harshil Shah"
+            alt="Knee, Hip and Shoulder Orthopaedic Treatments by Dr. Harshil Shah in Ahmedabad"
             className="treatment-hero-img-element"
             style={{ width: '100%', height: 'auto', display: 'block' }}
             loading="eager"
           />
         </picture>
+        <div className="hero-overlay-panel">
+          <div className="hero-overlay-inner">
+            <p className="hero-overlay-eyebrow">
+              Dr. Harshil Shah, MS (Ortho) · Ahmedabad · GMC Reg. G-36119
+            </p>
+            <h1 className="hero-overlay-h1">
+              Knee, Hip &amp; Shoulder Orthopaedic Treatments in Ahmedabad
+            </h1>
+            <p className="hero-overlay-sub">
+              Evidence-based joint replacement, robotic-assisted knee surgery, keyhole arthroscopy, sports injury care, and non-surgical joint preservation—tailored to your diagnosis.
+            </p>
+            <div className="hero-overlay-actions">
+              <Link to="/appointment" className="hero-overlay-btn-primary">
+                Book Consultation
+              </Link>
+              <a href="#3d-explorer" className="hero-overlay-btn-secondary">
+                Explore 3D Anatomy
+              </a>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Real 3D Interactive Joint Anatomy Explorer */}
       <section className="treatment-3d-section" id="3d-explorer" aria-label="Interactive 3D Joint Anatomy">
         <div className="shell">
           <div className="treatment-3d-header">
-            <h2 className="treatment-3d-title">Understand Your Joint Health in 3D</h2>
+            <h2 className="treatment-3d-title">
+              Understand Your Joint Health in 3D
+            </h2>
             <p className="treatment-3d-subtitle">
               I believe informed patients make the best recovery choices. Explore the interactive 3D model below to see the key ligaments, tendons, and cartilage structures of the knee, hip, and shoulder.
             </p>

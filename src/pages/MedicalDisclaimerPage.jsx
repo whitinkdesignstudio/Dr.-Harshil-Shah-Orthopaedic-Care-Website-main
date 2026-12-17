@@ -16,6 +16,7 @@ export default function MedicalDisclaimerPage() {
         title="Medical Disclaimer | Dr. Harshil Shah Orthopaedics"
         description="Medical information provided on this website is for educational purposes only and cannot replace professional clinical consultation or diagnosis."
         canonicalUrl="/medical-disclaimer"
+        ogImage="https://www.drharshilshah.com/doctor-hero-office.webp"
         schema={schema}
       />
       <h1 style={{ fontSize: '2.4rem', fontWeight: 700, color: '#0f2b30', marginBottom: '16px' }}>

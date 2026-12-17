@@ -10,16 +10,24 @@ const ROUTES = [
   '/',
   '/about',
   '/treatments',
+  '/knee-replacement',
+  '/knee-replacement/robotic',
+  '/hip-replacement',
+  '/sports-injury/acl-reconstruction',
+  '/shoulder/arthroscopy',
   '/treatments/avn-joint-preservation',
   '/patient-guides',
   '/surgical-videos',
   '/brochures',
   '/gallery',
   '/faq',
-  '/contact',
   '/appointment',
+  '/appointment/thank-you',
   '/privacy',
-  '/medical-disclaimer'
+  '/medical-disclaimer',
+  '/editorial-policy',
+  '/medical-review-policy',
+  '/404'
 ];
 
 /**
@@ -90,7 +98,9 @@ async function prerender() {
     const outPath =
       route === '/'
         ? path.join(distDir, 'index.html')
-        : path.join(distDir, route.replace(/^\//, ''), 'index.html');
+        : route === '/404'
+          ? path.join(distDir, '404.html')
+          : path.join(distDir, route.replace(/^\//, ''), 'index.html');
 
     fs.mkdirSync(path.dirname(outPath), { recursive: true });
     fs.writeFileSync(outPath, fullHtml, 'utf-8');

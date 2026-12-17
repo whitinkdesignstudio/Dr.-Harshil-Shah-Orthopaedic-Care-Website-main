@@ -439,6 +439,7 @@ export default function SurgicalVideosPage() {
         title="Operation Theatre & Surgical Videos | Dr. Harshil Shah"
         description="Watch surgical procedure videos by Dr. Harshil Shah in Ahmedabad, including robotic knee replacement, ligament reconstruction, and joint arthroscopy."
         canonicalUrl="/surgical-videos"
+        ogImage="https://www.drharshilshah.com/doctor-hero-office.webp"
         keywords="surgical videos orthopaedic, Knee Arthroscopy Video, Robotic Knee Replacement Video, Dr Harshil Shah surgery, Orthopedic Surgery Videos, ACL Reconstruction Surgery Video, Shoulder Arthroscopy Video"
         schema={{
           '@context': 'https://schema.org',
@@ -450,8 +451,16 @@ export default function SurgicalVideosPage() {
               itemListElement: surgicalVideos.slice(0, 10).map((v, idx) => ({
                 '@type': 'ListItem',
                 position: idx + 1,
-                name: v.title,
-                description: v.desc
+                item: {
+                  '@type': 'VideoObject',
+                  name: v.title,
+                  description: v.desc,
+                  thumbnailUrl: v.poster
+                    ? `https://www.drharshilshah.com${v.poster}`
+                    : 'https://www.drharshilshah.com/doctor-hero-office.webp',
+                  contentUrl: v.src ? `https://www.drharshilshah.com${v.src}` : undefined,
+                  uploadDate: '2026-10-01'
+                }
               }))
             },
             {
@@ -587,6 +596,8 @@ export default function SurgicalVideosPage() {
                 autoPlay
                 playsInline
                 preload="auto"
+                aria-label={modalVideo.title}
+                aria-describedby="surgical-modal-caption"
                 className="surgical-modal-video"
               />
             </div>
@@ -597,7 +608,9 @@ export default function SurgicalVideosPage() {
                 <span className="modal-file-id">My Clinical Surgical Archive</span>
               </div>
               <h2 className="modal-title">{modalVideo.title}</h2>
-              <p className="modal-desc">{modalVideo.desc}</p>
+              <p id="surgical-modal-caption" className="modal-desc">
+                <strong>Video Caption:</strong> {modalVideo.desc}
+              </p>
 
               <div className="modal-action-bar">
                 <Link

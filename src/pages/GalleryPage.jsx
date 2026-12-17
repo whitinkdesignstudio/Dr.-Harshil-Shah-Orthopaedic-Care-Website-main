@@ -72,12 +72,12 @@ export default function GalleryPage() {
     });
   };
 
-  const DOCTOR_IMG_BASE = `${import.meta.env.BASE_URL}galleri/docter img/`;
+  const CLINICAL_IMG_BASE = `${import.meta.env.BASE_URL}galleri/clinical/`;
 
   const galleryItems = [
     {
       id: 9,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.47.57 PM.webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-orthopaedics-clinic.webp`,
       tag: 'Professional Journey',
       title: 'Consultant Orthopaedics Appointment',
       subtitle: 'Welcoming Dr. Harshil Shah — Specialist in robotic joint care & arthroscopy',
@@ -86,18 +86,8 @@ export default function GalleryPage() {
       category: 'professional-journey'
     },
     {
-      id: 10,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.47.58 PM.webp`,
-      tag: 'Clinical Practice',
-      title: 'Pre-Op Patient Consultation & Guidance',
-      subtitle: 'Addressing queries with clarity and empathy',
-      size: 'big', // 2x2
-      anim: 'right-to-left',
-      category: 'clinical-practice'
-    },
-    {
       id: 11,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.47.58 PM (1).webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-mgh-boston-fellowship.webp`,
       tag: 'Professional Journey',
       title: 'Massachusetts General Hospital — Outpatient Surgery Center',
       subtitle: 'Advanced surgical fellowship & clinical experience at Mass General Brigham, USA',
@@ -107,7 +97,7 @@ export default function GalleryPage() {
     },
     {
       id: 12,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.47.58 PM (2).webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-shoulder-arthroscopy.webp`,
       tag: 'Academic & Training',
       title: 'Advanced Joint Cadaveric Lab Training',
       subtitle: 'Refining complex revision techniques',
@@ -117,7 +107,7 @@ export default function GalleryPage() {
     },
     {
       id: 13,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.47.59 PM.webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-knee-replacement-theatre.webp`,
       tag: 'Professional Journey',
       title: 'Massachusetts General Hospital, USA',
       subtitle: 'Clinical fellowship & training at Harvard-affiliated medical centre',
@@ -127,7 +117,7 @@ export default function GalleryPage() {
     },
     {
       id: 14,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.48.00 PM.webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-joint-navigation.webp`,
       tag: 'Professional Journey',
       title: 'Scientific Paper Presentation',
       subtitle: 'Outcomes in rapid-recovery joint pathways',
@@ -137,7 +127,7 @@ export default function GalleryPage() {
     },
     {
       id: 15,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.48.01 PM.webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-robotic-presentation.webp`,
       tag: 'Professional Journey',
       title: 'Practical Do\'s & Don\'ts in Robotic Surgery',
       subtitle: 'Keynote presentation at Curis Hospitals clinical forum',
@@ -147,7 +137,7 @@ export default function GalleryPage() {
     },
     {
       id: 16,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.48.01 PM (1).webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-healthcare-recognition.webp`,
       tag: 'Professional Journey',
       title: 'Times Healthcare Leaders Gujarat Award',
       subtitle: 'Recognition & honors presented by Optimal Media Solutions (Times of India)',
@@ -157,7 +147,7 @@ export default function GalleryPage() {
     },
     {
       id: 17,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.48.02 PM.webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-faculty-interaction.webp`,
       tag: 'Academic & Training',
       title: 'International Faculty Interaction',
       subtitle: 'Exchanging clinical insights with global specialists',
@@ -167,7 +157,7 @@ export default function GalleryPage() {
     },
     {
       id: 18,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.48.02 PM (1).webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-rotator-cuff-arthroscopy.webp`,
       tag: 'Surgical Theatre',
       title: 'Shoulder Arthroscopy in Progress',
       subtitle: 'Keyhole repair of rotator cuff and labrum',
@@ -177,7 +167,7 @@ export default function GalleryPage() {
     },
     {
       id: 20,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.48.03 PM.webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-arthroscopy-theatre.webp`,
       tag: 'Surgical Theatre',
       title: 'Minimally Invasive Joint Arthroscopy',
       subtitle: 'Live arthroscopic visualisation and keyhole ligament reconstruction',
@@ -187,7 +177,7 @@ export default function GalleryPage() {
     },
     {
       id: 21,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.48.03 PM (1).webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-surgical-precision.webp`,
       tag: 'Surgical Theatre',
       title: 'Pre-Operative Check & Surgical Readiness',
       subtitle: 'Ensuring utmost patient safety and surgical readiness',
@@ -197,7 +187,7 @@ export default function GalleryPage() {
     },
     {
       id: 23,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.48.04 PM (1).webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-academic-conference.webp`,
       tag: 'Professional Journey',
       title: 'Specialized Arthroplasty Certification',
       subtitle: 'Dedication to advanced clinical mastery',
@@ -207,7 +197,7 @@ export default function GalleryPage() {
     },
     {
       id: 24,
-      src: `${DOCTOR_IMG_BASE}WhatsApp Image 2026-08-24 at 12.48.04 PM (2).webp`,
+      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-clinical-team-ahmedabad.webp`,
       tag: 'Surgical Theatre',
       title: 'Knee Preservation & Realignment',
       subtitle: 'High tibial osteotomy and cartilage restoration',
@@ -217,7 +207,7 @@ export default function GalleryPage() {
     },
     {
       id: 26,
-      src: `${DOCTOR_IMG_BASE}IMG_2517.webp`,
+      src: `${import.meta.env.BASE_URL}galleri/docter img/IMG_2517.webp`,
       tag: 'Patient Care',
       title: 'Clinical Joint Assessment & Mobility Check',
       subtitle: 'Hands-on knee evaluation, ligament assessment and personalized patient recovery guidance',
@@ -261,6 +251,7 @@ export default function GalleryPage() {
         title="Clinical Gallery & Milestones | Dr. Harshil Shah Ahmedabad"
         description="Explore the clinical and surgical gallery of Dr. Harshil Shah featuring robotic joint surgeries, patient recovery milestones, and workshops in Ahmedabad."
         canonicalUrl="/gallery"
+        ogImage="https://www.drharshilshah.com/Image_02-3-1024x853.webp"
         keywords="orthopaedic surgery gallery, robotic surgery photos Ahmedabad, knee surgery recovery, Dr Harshil Shah pictures, Dr Harshil Shah Surgery Gallery, Knee Surgery Photos, Robotic Knee Surgery Photos, Orthopedic Surgery Gallery"
         schema={{
           '@context': 'https://schema.org',

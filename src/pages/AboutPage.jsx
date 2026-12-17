@@ -92,7 +92,7 @@ const campItems = [
     metaLabel: 'Publication',
     metaValue: 'Ahmedabad Times, The Times of India · 28 Nov 2026',
     description:
-      'Featured in Ahmedabad Times (The Times of India), highlighting Curis Hospital becoming the first medical institution in western India to introduce the SkyWalker™ orthopedic robotic system with MicroPort Orthopedics. The report covers its CT-based patient-specific planning, motion-follow precision, and true medial-pivot knee philosophy for natural joint movement and recovery.',
+      'Featured in Ahmedabad Times (The Times of India), highlighting Curis Hospital introducing the SkyWalker™ orthopedic robotic system with MicroPort Orthopedics (Nov 2026). The report covers its CT-based patient-specific planning, motion-follow precision, and medial-pivot knee design.',
     photos: [
       {
         src: '/Media Coverage.webp',
@@ -104,11 +104,11 @@ const campItems = [
   },
   {
     id: 'media-skywalker-launch',
-    title: 'West India’s First SkyWalker™ Robotic System Launched',
+    title: 'SkyWalker™ Robotic System Introduced at Curis Hospitals',
     metaLabel: 'Hospital',
     metaValue: 'Curis Hospitals, Ahmedabad · 24 Nov 2026',
     description:
-      'Curis Hospital, Ahmedabad launched Western India’s first SkyWalker™ Orthopedic Robotic System with MicroPort Orthopedics. Dr. Harshil Shah highlighted how real-time dynamic gap balancing improves knee alignment precision and recovery.',
+      'Curis Hospital, Ahmedabad introduced the SkyWalker™ Orthopedic Robotic System with MicroPort Orthopedics in November 2026. Dr. Harshil Shah discussed how CT-based planning and dynamic gap balancing assist surgical alignment during knee replacement.',
     link: 'https://newsbharatdaily.com/skywalker-orthopedic-robotic-system-launched-curis-hospital-ahmedabad/',
     linkLabel: 'Read Official Article',
     secondaryLink: 'https://www.instagram.com/reel/DgH9l8-xLNX/',
@@ -270,6 +270,7 @@ export default function AboutPage() {
         title="About Dr. Harshil Shah | Orthopaedic Surgeon Ahmedabad"
         description="Learn about Dr. Harshil Shah (MBBS, MS Orthopaedics), his fellowships at HSS New York and MGH Boston, and his patient-first orthopaedic care in Ahmedabad."
         canonicalUrl="/about"
+        ogImage="https://www.drharshilshah.com/profile2.webp"
         keywords="Dr Harshil Shah, orthopaedic surgeon qualifications, HSS New York Fellowship, MGH Boston, joint replacement surgeon Ahmedabad, Dr Harshil Shah Orthopedic Surgeon, Orthopedic Surgeon Qualifications, Orthopedic Surgeon Profile, Orthopedic Specialist Ahmedabad"
         schema={{
           '@context': 'https://schema.org',
@@ -324,10 +325,10 @@ export default function AboutPage() {
           ]
         }}
       />
-      {/* Hero Banner */}
-      <section className="about-hero-image-banner" aria-label="Hero Banner" style={{ width: '100%', lineHeight: 0 }}>
+      {/* Hero Banner with Live-HTML Overlay */}
+      <section className="about-hero-image-banner hero-overlay-section" aria-label="Hero Banner">
         <picture style={{ display: 'block', width: '100%' }}>
-          <source media="(max-width: 768px)" srcSet="/galleri/aboutpage-banner-mobile.webp" />
+          <source media="(max-width: 768px)" srcSet="/galleri/aboutpage-banner-mobile.webp" width="742" height="1024" />
           <img
             src="/galleri/hero-section-about-page.webp"
             alt="About Dr. Harshil Shah - Consultant Orthopaedic Surgeon"
@@ -335,6 +336,27 @@ export default function AboutPage() {
             loading="eager"
           />
         </picture>
+        <div className="hero-overlay-panel">
+          <div className="hero-overlay-inner">
+            <p className="hero-overlay-eyebrow">
+              Consultant Orthopaedic &amp; Joint Surgeon · GMC Reg. G-36119
+            </p>
+            <h1 className="hero-overlay-h1">
+              About Dr. Harshil Shah, MS (Ortho)
+            </h1>
+            <p className="hero-overlay-sub">
+              Fellowship-trained at HSS New York and MGH Boston, practising in Ahmedabad across Curis, Sterling, Lilavati and Kakadiya Hospitals.
+            </p>
+            <div className="hero-overlay-actions">
+              <Link to="/appointment" className="hero-overlay-btn-primary">
+                Book Consultation
+              </Link>
+              <Link to="/treatments" className="hero-overlay-btn-secondary">
+                Explore Treatments
+              </Link>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section className="about-content-section">

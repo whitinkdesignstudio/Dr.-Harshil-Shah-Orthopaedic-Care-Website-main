@@ -1,7 +1,10 @@
 import React, { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import emailjs from '@emailjs/browser';
 
 export default function AppointmentForm() {
+  const navigate = useNavigate();
+  const [honeypot, setHoneypot] = useState('');
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -10,7 +13,7 @@ export default function AppointmentForm() {
     date: '',
     time: 'Morning',
     reason: '',
-    consent: true
+    consent: false
   });
 
   const [submittedData, setSubmittedData] = useState(null);
@@ -88,7 +91,16 @@ export default function AppointmentForm() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (honeypot) return;
     if (submitting) return;
+
+    try {
+      const lastSubmit = Number(window.sessionStorage.getItem('dhs_last_form_submit') || 0);
+      if (lastSubmit && Date.now() - lastSubmit < 30000) {
+        setErrorMessage('Please wait 30 seconds before submitting another request.');
+        return;
+      }
+    } catch {}
 
     const errors = validateForm();
     if (Object.keys(errors).length > 0) {
@@ -124,6 +136,10 @@ export default function AppointmentForm() {
         await new Promise((resolve) => setTimeout(resolve, 800));
       }
 
+      try {
+        window.sessionStorage.setItem('dhs_last_form_submit', String(Date.now()));
+      } catch {}
+
       setSubmittedData(templateParams);
       setSubmitted(true);
       setFormData({
@@ -134,7 +150,14 @@ export default function AppointmentForm() {
         date: '',
         time: 'Morning',
         reason: '',
-        consent: true
+        consent: false
+      });
+      navigate('/appointment/thank-you', {
+        state: {
+          summary: {
+            appointment_date: templateParams.appointment_date
+          }
+        }
       });
     } catch (error) {
       console.error('EmailJS submission failed:', error);
@@ -277,6 +300,19 @@ export default function AppointmentForm() {
             />
           </label>
 
+          <div style={{ position: 'absolute', left: '-9999px', opacity: 0, pointerEvents: 'none' }} aria-hidden="true">
+            <label htmlFor="clinic_website_hp">Website</label>
+            <input
+              id="clinic_website_hp"
+              type="text"
+              name="website"
+              tabIndex="-1"
+              autoComplete="off"
+              value={honeypot}
+              onChange={(e) => setHoneypot(e.target.value)}
+            />
+          </div>
+
           <label className="consent">
             <input
               type="checkbox"
@@ -286,7 +322,10 @@ export default function AppointmentForm() {
               required
             />
             <span>
-              I agree to be contacted by Dr. Harshil Shah's clinic via phone / WhatsApp regarding my consultation request.
+              I agree to Dr. Harshil Shah&apos;s clinic contacting me via phone or WhatsApp only for coordinating this consultation, as described in the{' '}
+              <Link to="/privacy" style={{ color: '#146c72', textDecoration: 'underline' }}>
+                Privacy Policy
+              </Link>.
             </span>
           </label>
           {fieldErrors.consent && <small style={{ color: '#ef4444', display: 'block', marginBottom: '8px' }}>{fieldErrors.consent}</small>}

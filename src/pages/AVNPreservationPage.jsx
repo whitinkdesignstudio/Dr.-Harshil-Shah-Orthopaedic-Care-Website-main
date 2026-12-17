@@ -7,7 +7,7 @@ const AVN_CLINICAL_FAQS = [
   {
     id: 'avn-faq-1',
     question: 'Can Avascular Necrosis (AVN) be treated without undergoing hip replacement?',
-    answer: 'Yes. In its early stages (Ficat-Arlet Stages 1 and 2), before structural collapse of the femoral head occurs, AVN can be successfully managed without total hip replacement. Dr. Harshil Shah provides an evidence-based non-surgical protocol combining repurposed Bisphosphonates and Teriparatide (lasting 1.5 to 2 years with up to 95% success in Stage 2) as well as minimally invasive biological procedures such as core decompression with BMAC when indicated, helping young patients avoid or delay hip replacement.'
+    answer: 'Yes. In its early stages (Ficat-Arlet Stages 1 and 2), before structural collapse of the femoral head occurs, AVN can often be managed without total hip replacement. Dr. Harshil Shah evaluates patients for an evidence-based non-surgical protocol combining repurposed Bisphosphonates and Teriparatide (typically over 1.5 to 2 years) as well as minimally invasive procedures such as core decompression with BMAC when clinically indicated, aiming to preserve the natural hip joint and delay or avoid hip replacement. Outcomes depend on disease stage, lesion size, and individual patient factors.'
   },
   {
     id: 'avn-faq-2',
@@ -17,7 +17,7 @@ const AVN_CLINICAL_FAQS = [
   {
     id: 'avn-faq-3',
     question: 'What is the Bisphosphonate & Teriparatide non-surgical protocol for early AVN?',
-    answer: 'Building on the landmark medical protocol pioneered by Dr. Sanjay Agarwala at P. D. Hinduja Hospital, Mumbai, this non-surgical treatment uses the repurposed combination of Bisphosphonates (to halt osteoclastic bone breakdown) and Teriparatide (to stimulate new bone formation). The treatment course typically lasts 1.5 to 2 years and achieves up to a 95% joint-preservation success rate in Stage 2 AVN, helping young patients avoid or significantly delay hip replacement.'
+    answer: 'Building on the published medical protocol studied by Dr. Sanjay Agarwala at P. D. Hinduja Hospital, Mumbai, this non-surgical treatment uses the repurposed combination of Bisphosphonates (to slow osteoclastic bone breakdown) and Teriparatide (to support new bone formation). The treatment course typically lasts 1.5 to 2 years and is considered in early pre-collapse AVN (Stages 1 and 2) to help eligible young patients preserve their natural hip joint. Suitability and outcomes vary by stage and lesion extent.'
   },
   {
     id: 'avn-faq-7',
@@ -56,8 +56,9 @@ export default function AVNPreservationPage() {
     <div className="avn-page-wrapper">
       <SEO
         title="Non-Surgical AVN Hip Treatment (Bisphosphonates & Teriparatide) | Dr. Harshil Shah"
-        description="Avoid or delay hip replacement at a young age with Dr. Harshil Shah's non-surgical AVN hip treatment using repurposed Bisphosphonates and Teriparatide (1.5–2 years, 95% success in Stage 2) in Ahmedabad."
+        description="Explore stage-based non-surgical AVN hip preservation options in Ahmedabad with Dr. Harshil Shah, including Bisphosphonates, Teriparatide, and core decompression."
         canonicalUrl="/treatments/avn-joint-preservation"
+        ogImage="https://www.drharshilshah.com/hip-care-card.webp"
         keywords="Non-Surgical AVN Hip Treatment, Bisphosphonates and Teriparatide for AVN, AVN Hip Treatment Ahmedabad, Avascular Necrosis Joint Preservation, Stage 2 AVN Treatment, Dr Sanjay Agarwala AVN Protocol, Dr Harshil Shah Hip Specialist Ahmedabad, Avoid Hip Replacement AVN, Steroid Induced AVN Hip"
         schema={{
           '@context': 'https://schema.org',
@@ -65,9 +66,15 @@ export default function AVNPreservationPage() {
             {
               '@type': 'MedicalWebPage',
               name: 'Non-Surgical Avascular Necrosis (AVN) of Hip Joint Preservation',
-              description: 'Evidence-based non-surgical AVN hip correction using repurposed Bisphosphonates and Teriparatide over 1.5 to 2 years with 95% success in Stage 2.',
+              description: 'Stage-based non-surgical and joint-preserving AVN hip management options including Bisphosphonates, Teriparatide, and core decompression.',
               url: 'https://www.drharshilshah.com/treatments/avn-joint-preservation',
-              specialty: 'Orthopaedic Surgery',
+              specialty: 'https://schema.org/Musculoskeletal',
+              lastReviewed: '2026-12-16',
+              reviewedBy: {
+                '@type': 'Person',
+                '@id': 'https://www.drharshilshah.com/#physician',
+                name: 'Dr. Harshil Shah'
+              },
               about: [
                 'Avascular Necrosis of Hip',
                 'Bisphosphonates Therapy',
@@ -133,7 +140,7 @@ export default function AVNPreservationPage() {
               <div className="avn-stats-strip" role="list" aria-label="Key Treatment Highlights">
                 <div className="avn-stat-item" role="listitem">
                   <div className="avn-stat-top">
-                    <span className="avn-stat-value">95%</span>
+                    <span className="avn-stat-value">Stage 1–2</span>
                     <span className="avn-stat-icon" aria-hidden="true">
                       <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                         <circle cx="12" cy="12" r="10" />
@@ -141,7 +148,7 @@ export default function AVNPreservationPage() {
                       </svg>
                     </span>
                   </div>
-                  <span className="avn-stat-label">Success Rate in Stage 2 AVN</span>
+                  <span className="avn-stat-label">Best Window for Preservation</span>
                 </div>
 
                 <div className="avn-stat-item" role="listitem">
@@ -374,7 +381,7 @@ export default function AVNPreservationPage() {
                 </p>
               </div>
               <div className="avn-stage-row-status">
-                95% Preservation Success (Medical + BMAC)
+                Joint Preservation Candidate (Medical / Core Decompression)
               </div>
             </div>
 
@@ -442,7 +449,7 @@ export default function AVNPreservationPage() {
                   <span className="mock-check-icon">
                     <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
                   </span>
-                  <span><strong>95% success rate in Stage 2 AVN</strong> when started before collapse.</span>
+                  <span>Considered in <strong>pre-collapse Stage 1–2 AVN</strong>; outcomes depend on lesion size and stage.</span>
                 </li>
                 <li className="mock-checklist-item">
                   <span className="mock-check-icon">
@@ -728,9 +735,25 @@ export default function AVNPreservationPage() {
       </section>
 
       {/* =========================================================================
-          7. CONSULTATION & MRI REVIEW CTA (Matches HomePage unified consult card)
+          7. CLINICAL REFERENCES & MEDICAL REVIEW (E-E-A-T)
           ========================================================================= */}
-
+      <section style={{ padding: '0 20px 56px' }} aria-label="Clinical References and Medical Review">
+        <div className="mock-shell" style={{ maxWidth: '960px', margin: '0 auto', background: '#ffffff', border: '1px solid #d5e4e5', borderRadius: '12px', padding: '24px' }}>
+          <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#0f2b30', marginBottom: '10px' }}>
+            Clinical References &amp; Medical Review
+          </h2>
+          <p style={{ fontSize: '0.9rem', color: '#526e75', marginBottom: '10px', lineHeight: 1.6 }}>
+            <strong>Medically reviewed by:</strong> Dr. Harshil Shah, MS (Orthopaedics), Gujarat Medical Council Reg. No. G-36119 · <strong>Last reviewed:</strong> 2026-12-16.{' '}
+            <Link to="/editorial-policy" style={{ color: '#146c72', textDecoration: 'underline' }}>Editorial Policy</Link> ·{' '}
+            <Link to="/medical-review-policy" style={{ color: '#146c72', textDecoration: 'underline' }}>Medical Review Policy</Link>
+          </p>
+          <ul style={{ margin: 0, paddingLeft: '20px', color: '#526e75', fontSize: '0.88rem', lineHeight: 1.65 }}>
+            <li>ARCO Staging System for Osteonecrosis of the Femoral Head (Association Research Circulation Osseous)</li>
+            <li>Agarwala S, Vijayvargiya M. Combination of bisphosphonate and teriparatide in early-stage avascular necrosis of the femoral head (PubMed-indexed clinical studies)</li>
+            <li>AAOS OrthoInfo: Osteonecrosis of the Hip (orthoinfo.aaos.org)</li>
+          </ul>
+        </div>
+      </section>
 
     </div>
   );

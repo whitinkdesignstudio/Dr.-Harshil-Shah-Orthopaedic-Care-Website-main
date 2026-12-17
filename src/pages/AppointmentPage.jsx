@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import emailjs from '@emailjs/browser';
 import SEO from '../components/SEO';
 import '../styles/contactPage.css';
@@ -7,6 +7,7 @@ import '../styles/appointmentPage.css';
 
 export default function AppointmentPage() {
   const location = useLocation();
+  const navigate = useNavigate();
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -16,7 +17,7 @@ export default function AppointmentPage() {
     date: '',
     time: '',
     reason: '',
-    consent: true
+    consent: false
   });
 
   useEffect(() => {
@@ -315,6 +316,14 @@ export default function AppointmentPage() {
 
     if (loading) return;
 
+    try {
+      const lastSubmit = Number(window.sessionStorage.getItem('dhs_last_form_submit') || 0);
+      if (lastSubmit && Date.now() - lastSubmit < 30000) {
+        setErrorMessage('Please wait 30 seconds before submitting another request.');
+        return;
+      }
+    } catch {}
+
     const errors = validateForm();
     if (Object.keys(errors).length > 0) {
       setFieldErrors(errors);
@@ -354,6 +363,10 @@ export default function AppointmentPage() {
         await new Promise((resolve) => setTimeout(resolve, 800));
       }
 
+      try {
+        window.sessionStorage.setItem('dhs_last_form_submit', String(Date.now()));
+      } catch {}
+
       setSubmittedData({
         ...templateParams,
         referenceId,
@@ -371,9 +384,17 @@ export default function AppointmentPage() {
         date: '',
         time: '',
         reason: '',
-        consent: true
+        consent: false
       });
       setSecondOpinionPdf(null);
+      navigate('/appointment/thank-you', {
+        state: {
+          summary: {
+            referenceId,
+            appointment_date: formattedDate
+          }
+        }
+      });
     } catch (error) {
       console.error('EmailJS appointment submission failed:', error);
       setErrorMessage(
@@ -390,6 +411,7 @@ export default function AppointmentPage() {
         title="Book an Appointment & Contact | Dr. Harshil Shah Ahmedabad"
         description="Schedule an in-clinic consultation or second opinion review with Dr. Harshil Shah at Curis Hospitals, Ahmedabad. Call +91 93167 53985 or book online."
         canonicalUrl="/appointment"
+        ogImage="https://www.drharshilshah.com/contact-hero-doctor.webp"
         keywords="orthopaedic doctor appointment Ahmedabad, Dr Harshil Shah contact, Curis Hospitals Bodakdev, knee doctor booking, Orthopedic Doctor Appointment Ahmedabad, Dr Harshil Shah Appointment, Dr Harshil Shah Contact Number, Orthopedic Doctor Near Me, Orthopedic Surgeon Near Me, Knee Specialist Near Me, Joint Replacement Doctor Ahmedabad"
         schema={{
           '@context': 'https://schema.org',
@@ -1041,7 +1063,10 @@ export default function AppointmentPage() {
                         className="appt-custom-check"
                       />
                       <span className="appt-consent-text">
-                        I consent to Dr. Harshil Shah's clinic contacting me via Phone / WhatsApp to verify and coordinate my consultation appointment.
+                        I consent to Dr. Harshil Shah&apos;s clinic contacting me via Phone / WhatsApp solely to coordinate this consultation, in line with the{' '}
+                        <Link to="/privacy" style={{ color: '#146c72', textDecoration: 'underline' }}>
+                          Privacy Policy
+                        </Link>.
                       </span>
                     </label>
                     {fieldErrors.consent && <span className="appt-error-hint">{fieldErrors.consent}</span>}

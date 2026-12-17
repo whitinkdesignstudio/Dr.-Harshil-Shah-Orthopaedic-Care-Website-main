@@ -125,17 +125,21 @@ export default function Footer() {
         <div className="footer-nav-col footer-explore-col">
           <p className="footer-label">Explore</p>
           <Link to="/about">About Dr. Harshil Shah</Link>
-          <Link to="/treatments">Treatments</Link>
+          <Link to="/knee-replacement">Knee Replacement</Link>
+          <Link to="/knee-replacement/robotic">Robotic Knee Surgery</Link>
+          <Link to="/hip-replacement">Hip Replacement</Link>
+          <Link to="/sports-injury/acl-reconstruction">ACL &amp; Sports Injury</Link>
+          <Link to="/shoulder/arthroscopy">Shoulder Arthroscopy</Link>
           <Link to="/treatments/avn-joint-preservation">AVN Joint Preservation</Link>
-          <Link to="/brochures">Patient brochures</Link>
-          <Link to="/gallery">Case gallery</Link>
         </div>
 
         {/* Patient Help Col */}
         <div className="footer-nav-col footer-help-col">
           <p className="footer-label">Patient Help</p>
-          <Link to="/appointment">Contact & Book Appointment</Link>
-          <Link to="/faq">Common questions</Link>
+          <Link to="/appointment">Book Appointment</Link>
+          <Link to="/faq">Common Questions</Link>
+          <Link to="/editorial-policy">Editorial Policy</Link>
+          <Link to="/medical-review-policy">Medical Review Policy</Link>
           <Link to="/privacy">Privacy Policy</Link>
           <Link to="/medical-disclaimer">Medical Disclaimer</Link>
         </div>

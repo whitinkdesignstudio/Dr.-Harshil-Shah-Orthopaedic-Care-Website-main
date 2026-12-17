@@ -23,6 +23,7 @@ export default function NotFoundPage() {
         title="Page Not Found (404)"
         description="The page you are looking for does not exist or has been moved. Explore orthopaedic treatments or book a consultation with Dr. Harshil Shah today."
         canonicalUrl="/404"
+        robots="noindex, nofollow"
         schema={schema}
       />
       <div style={{ maxWidth: '600px', margin: '0 auto' }}>

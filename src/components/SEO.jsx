@@ -6,6 +6,7 @@ export default function SEO({
   description,
   keywords,
   canonicalUrl,
+  robots = 'index, follow',
   ogType = 'website',
   ogImage = 'https://www.drharshilshah.com/doctor-hero-office.webp',
   schema
@@ -65,8 +66,8 @@ export default function SEO({
       {/* Title & Standard Meta */}
       <title>{fullTitle}</title>
       <meta name="description" content={metaDescription} />
-      <meta name="robots" content="index, follow" />
-      <meta http-equiv="X-Robots-Tag" content="index, follow" />
+      <meta name="robots" content={robots} />
+      <meta http-equiv="X-Robots-Tag" content={robots} />
       <meta name="publisher" content="Dr. Harshil Shah" />
       <link rel="publisher" href="https://www.drharshilshah.com/" />
       {keywords && <meta name="keywords" content={keywords} />}

@@ -98,6 +98,7 @@ export default function HomePage() {
         title="Dr. Harshil Shah | Orthopaedic Surgeon, Ahmedabad"
         description="Fellowship-trained in joint replacement and arthroscopy (HSS New York, MGH Boston). Knee, hip and shoulder care in Ahmedabad."
         keywords="Dr Harshil Shah, orthopaedic surgeon in Ahmedabad, joint replacement surgeon Ahmedabad, knee replacement Ahmedabad, hip replacement Ahmedabad, shoulder arthroscopy Ahmedabad, AVN joint preservation, Orthopedic Doctor in Ahmedabad, Orthopedic Surgeon in Ahmedabad, Best Orthopedic Surgeon in Ahmedabad, Best Orthopedic Doctor in Ahmedabad, Orthopedic Specialist in Ahmedabad, Joint Replacement Surgeon in Ahmedabad, Knee Replacement Surgeon in Ahmedabad, Hip Replacement Surgeon in Ahmedabad, Knee Pain Doctor in Ahmedabad"
+        ogImage="https://www.drharshilshah.com/galleri/homepage-herosection.webp"
         canonicalUrl="/"
         schema={{
           '@context': 'https://schema.org',
@@ -112,13 +113,10 @@ export default function HomePage() {
         }}
       />
 
-      {/* Hero Banner */}
-      <section className="home-hero-image-banner" aria-label="Hero Banner" style={{ width: '100%', lineHeight: 0 }}>
-        <h1 className="sr-only">
-          Dr. Harshil Shah – Orthopaedic, Hip, Knee &amp; Shoulder Surgeon in Ahmedabad
-        </h1>
+      {/* Hero Banner with Live-HTML Overlay */}
+      <section className="home-hero-image-banner hero-overlay-section" aria-label="Hero Banner">
         <picture style={{ display: 'block', width: '100%' }}>
-          <source media="(max-width: 768px)" srcSet="/galleri/home-phone-version-banner.webp" width="824" height="298" />
+          <source media="(max-width: 768px)" srcSet="/galleri/home-phone-version-banner.webp" width="742" height="1024" />
           <img
             src="/galleri/homepage-herosection.webp"
             alt="Dr. Harshil Shah - Hip, Knee &amp; Shoulder Surgeon"
@@ -130,6 +128,32 @@ export default function HomePage() {
             height="724"
           />
         </picture>
+        <div className="hero-overlay-panel">
+          <div className="hero-overlay-inner">
+            <p className="hero-overlay-eyebrow">
+              Dr. Harshil Shah, MS (Ortho) · HSS New York &amp; MGH Boston · Reg. G-36119
+            </p>
+            <h1 className="hero-overlay-h1">
+              Orthopaedic Surgeon in Ahmedabad for Knee, Hip &amp; Shoulder Care
+            </h1>
+            <p className="hero-overlay-sub">
+              Evidence-based joint replacement, keyhole arthroscopy, and joint preservation at Curis Hospitals, Bodakdev.
+            </p>
+            <div className="hero-overlay-actions">
+              <Link to="/appointment" className="hero-overlay-btn-primary">
+                Book Consultation
+              </Link>
+              <a
+                href="https://wa.me/919316753985"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hero-overlay-btn-secondary"
+              >
+                WhatsApp Clinic
+              </a>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* =========================================================================
@@ -318,7 +342,9 @@ export default function HomePage() {
             {/* Left: OT Surgery Image with Play Button */}
             <div className="mock-approach-visual">
               <img
-                src="/galleri/docter img/WhatsApp Image 2026-08-24 at 12.48.03 PM.webp"
+                src="/galleri/clinical/dr-harshil-shah-arthroscopy-theatre.webp"
+                srcSet="/responsive/dr-harshil-shah-arthroscopy-theatre-400w.webp 400w, /responsive/dr-harshil-shah-arthroscopy-theatre-800w.webp 800w"
+                sizes="(max-width: 768px) 100vw, 600px"
                 alt="Dr. Harshil Shah performing surgery in theatre"
                 className="mock-approach-img"
                 width="600"
@@ -406,47 +432,7 @@ export default function HomePage() {
       </section>
 
 
-      {/* =========================================================================
-          6. HONORS & RECOGNITIONS
-          ========================================================================= */}
-      <section className="mock-awards-section" id="awards" aria-label="Honors & Recognition">
-        <div className="mock-shell">
-          <div className="mock-section-header" style={{ alignItems: 'flex-start', textAlign: 'left' }}>
-            <div className="mock-section-header-left" style={{ textAlign: 'left', alignItems: 'flex-start', marginLeft: 0 }}>
-              
-              <h2 className="mock-title" style={{ textAlign: 'left', marginLeft: 0 }}>Recognitions &amp; Honors</h2>
-              <p className="mock-subtitle" style={{ textAlign: 'left', marginLeft: 0 }}>
-                Recognitions and advanced surgical fellowships that reflect my ongoing commitment to providing you with the highest standard of care.
-              </p>
-            </div>
-           
-          </div>
 
-          <div className="mock-awards-grid">
-            <div className="mock-award-card is-primary-award" style={{ display: 'grid', gridTemplateColumns: 'minmax(240px, 420px) minmax(0, 1fr)', gap: '22px', alignItems: 'center' }}>
-              <div className="mock-award-photo-wrap" style={{ marginBottom: 0, height: '230px' }}>
-                <img
-                  src="/toi-healthcare-leaders-award.webp"
-                  alt="Dr. Harshil Shah receiving Times of India Healthcare Leaders Award 2026"
-                  className="mock-award-photo-img"
-                  loading="lazy"
-                  width="420"
-                  height="230"
-                />
-              </div>
-
-              <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-
-                <span className="mock-award-badge" style={{ background: '#eaf6f7', color: '#146c72' }}>Recognition</span>
-                <strong className="mock-award-name">Times of India Healthcare Leaders 2026</strong>
-                <p className="mock-award-desc">
-                  Conferred by Optimal Media Solutions (Times Group) recognizing clinical practice in orthopaedic surgery, joint preservation, and arthroscopy in Ahmedabad.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
 
       {/* =========================================================================
@@ -485,6 +471,8 @@ export default function HomePage() {
                 <div className="mock-daycare-ring">
                   <img
                     src="/knee-motion-v2.webp"
+                    srcSet="/responsive/knee-motion-v2-400w.webp 400w, /responsive/knee-motion-v2-800w.webp 800w"
+                    sizes="(max-width: 768px) 220px, 260px"
                     alt="Knee joint anatomical model"
                     className="mock-daycare-joint-img"
                     loading="lazy"
@@ -537,8 +525,12 @@ export default function HomePage() {
                   <div className="mock-split-thumb-wrap">
                     <img
                       src="/galleri/brochure/knee-replacement-guide.webp"
+                      srcSet="/responsive/knee-replacement-guide-400w.webp 400w, /responsive/knee-replacement-guide-800w.webp 800w"
+                      sizes="(max-width: 768px) 45vw, 220px"
                       alt="Understanding Knee Replacement Guide Cover"
                       className="mock-split-thumb-img"
+                      width="220"
+                      height="290"
                       loading="lazy"
                     />
                   </div>
@@ -567,8 +559,12 @@ export default function HomePage() {
                   <div className="mock-split-thumb-wrap">
                     <img
                       src="/galleri/brochure/hip-conditions-ground.webp"
+                      srcSet="/responsive/hip-conditions-ground-400w.webp 400w, /responsive/hip-conditions-ground-800w.webp 800w"
+                      sizes="(max-width: 768px) 45vw, 220px"
                       alt="Understanding Hip Replacement Guide Cover"
                       className="mock-split-thumb-img"
+                      width="220"
+                      height="290"
                       loading="lazy"
                     />
                   </div>
@@ -597,8 +593,12 @@ export default function HomePage() {
                   <div className="mock-split-thumb-wrap">
                     <img
                       src="/galleri/brochure/knee-sports-injury-guide.webp"
+                      srcSet="/responsive/knee-sports-injury-guide-400w.webp 400w, /responsive/knee-sports-injury-guide-800w.webp 800w"
+                      sizes="(max-width: 768px) 45vw, 220px"
                       alt="Sports Injuries & Arthroscopy Guide Cover"
                       className="mock-split-thumb-img"
+                      width="220"
+                      height="290"
                       loading="lazy"
                     />
                   </div>
@@ -627,8 +627,12 @@ export default function HomePage() {
                   <div className="mock-split-thumb-wrap">
                     <img
                       src="/galleri/brochure/shoulder-arthroscopy-guide.webp"
+                      srcSet="/responsive/shoulder-arthroscopy-guide-400w.webp 400w, /responsive/shoulder-arthroscopy-guide-800w.webp 800w"
+                      sizes="(max-width: 768px) 45vw, 220px"
                       alt="Shoulder Care & Arthroscopy Guide Cover"
                       className="mock-split-thumb-img"
+                      width="220"
+                      height="290"
                       loading="lazy"
                     />
                   </div>

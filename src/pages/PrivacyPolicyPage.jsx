@@ -16,6 +16,7 @@ export default function PrivacyPolicyPage() {
         title="Privacy Policy | Dr. Harshil Shah Orthopaedic Clinic"
         description="Learn how Dr. Harshil Shah's orthopaedic clinic in Ahmedabad safeguards your medical records, online appointment details, and patient privacy."
         canonicalUrl="/privacy"
+        ogImage="https://www.drharshilshah.com/doctor-hero-office.webp"
         schema={schema}
       />
       <h1 style={{ fontSize: '2.4rem', fontWeight: 700, color: '#0f2b30', marginBottom: '16px' }}>

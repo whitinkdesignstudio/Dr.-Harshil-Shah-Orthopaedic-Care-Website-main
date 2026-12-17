@@ -64,6 +64,7 @@ export default function BrochuresPage() {
         title="Patient Education Brochures & Guides | Dr. Harshil Shah"
         description="Download free medical guides and brochures authored by Dr. Harshil Shah on knee replacement, hip restoration, sports injuries, and shoulder arthroscopy."
         canonicalUrl="/brochures"
+        ogImage="https://www.drharshilshah.com/galleri/brochure/knee-replacement-guide.webp"
         keywords="orthopaedic patient guide PDF, Knee Surgery Brochure, Hip Replacement Guide, Dr Harshil Shah downloads, Orthopedic Surgery Guide PDF, Knee Replacement Guide, Orthopedic Patient Guide PDF"
         schema={{
           '@context': 'https://schema.org',

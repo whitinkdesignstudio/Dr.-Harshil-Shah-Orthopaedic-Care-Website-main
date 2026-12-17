@@ -17618,11 +17618,11 @@ button {
 }
 
 .footer-brand .brand-copy small {
-  color: #b0d0d2 !important;
+  color: #e2f1f2 !important;
 }
 
 .footer-brand p {
-  color: #b0d0d2 !important;
+  color: #e2f1f2 !important;
   font-size: 13.5px !important;
   line-height: 1.7 !important;
 }
@@ -17637,7 +17637,7 @@ button {
 }
 
 .footer-grid>div:not(:first-child)>a {
-  color: #b0d0d2 !important;
+  color: #e2f1f2 !important;
   font-size: 13.5px !important;
   padding: 8px 0 !important;
   transition: all 0.2s ease !important;
@@ -41865,5 +41865,262 @@ header#site-header.is-scrolled {
 
   .daycare-left-timeline-track {
     display: none;
+  }
+}
+
+
+/* =========================================================================
+   Accessibility & Mobile Sticky CTA Bar (WCAG 2.2 AA)
+   ========================================================================= */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #146c72;
+  outline-offset: 2px;
+}
+
+.mobile-sticky-cta-bar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 68px;
+  }
+
+  .mobile-sticky-cta-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 9990;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.35fr;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #ffffff;
+    border-top: 1px solid #d5e4e5;
+    box-shadow: 0 -4px 16px rgba(15, 43, 48, 0.08);
+  }
+
+  .mobile-sticky-btn {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .mobile-sticky-outline {
+    background: #eaf4f4;
+    color: #0f2b30;
+    border: 1px solid #d5e4e5;
+  }
+
+  .mobile-sticky-primary {
+    background: #146c72;
+    color: #ffffff;
+    border: 1px solid #146c72;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* Skip to content link (WCAG 2.2 AA) */
+.skip-to-content {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 10000;
+  background: #146c72;
+  color: #ffffff;
+  padding: 10px 18px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0 0 8px 0;
+}
+
+.skip-to-content:focus {
+  left: 12px;
+  top: 12px;
+}
+
+/* =========================================================================
+   Hero Live-HTML Overlay (replaces baked-in image text cleanly on desktop)
+   ========================================================================= */
+.hero-overlay-section {
+  position: relative;
+  width: 100%;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.hero-overlay-panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  padding: 28px clamp(20px, 5vw, 72px);
+  background: linear-gradient(
+    90deg,
+    rgba(248, 251, 251, 0.98) 0%,
+    rgba(248, 251, 251, 0.96) 78%,
+    rgba(248, 251, 251, 0) 100%
+  );
+  line-height: 1.4;
+  z-index: 2;
+}
+
+.hero-overlay-inner {
+  max-width: 560px;
+}
+
+.hero-overlay-section .hero-overlay-eyebrow {
+  margin: 0 0 8px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  color: #146c72 !important;
+  letter-spacing: 0.01em !important;
+}
+
+.hero-overlay-section .hero-overlay-h1 {
+  margin: 0 0 10px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: clamp(1.7rem, 2.2vw, 2.2rem) !important;
+  font-weight: 600 !important;
+  color: #0f2b30 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.01em !important;
+}
+
+.hero-overlay-section .hero-overlay-sub {
+  margin: 0 0 18px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: 0.98rem !important;
+  font-weight: 400 !important;
+  color: #526e75 !important;
+  line-height: 1.55 !important;
+}
+
+.hero-overlay-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hero-overlay-btn-primary {
+  background: #146c72;
+  color: #ffffff;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500;
+  font-size: 0.92rem;
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay-btn-secondary {
+  background: #ffffff;
+  color: #146c72;
+  border: 1px solid #146c72;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500;
+  font-size: 0.92rem;
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 960px) {
+  .hero-overlay-panel {
+    width: 58%;
+    padding: 20px 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .floating-whatsapp-btn {
+    display: none !important;
+  }
+
+  .hero-overlay-panel {
+    position: absolute;
+    top: 47%;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: transparent;
+    padding: 8px 18px 18px;
+    display: flex;
+    align-items: center;
+  }
+
+  .hero-overlay-inner {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-overlay-section .hero-overlay-eyebrow {
+    font-size: 0.78rem !important;
+    font-weight: 500 !important;
+    margin-bottom: 4px;
+  }
+
+  .hero-overlay-section .hero-overlay-h1 {
+    font-size: 1.32rem !important;
+    font-weight: 600 !important;
+    line-height: 1.22 !important;
+    margin-bottom: 6px;
+  }
+
+  .hero-overlay-section .hero-overlay-sub {
+    font-size: 0.85rem !important;
+    font-weight: 400 !important;
+    line-height: 1.48 !important;
+    margin-bottom: 12px;
+  }
+
+  .hero-overlay-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .hero-overlay-btn-primary,
+  .hero-overlay-btn-secondary {
+    padding: 10px 10px;
+    font-size: 0.84rem;
+    border-radius: 10px;
+    width: 100%;
+    text-align: center;
   }
 }

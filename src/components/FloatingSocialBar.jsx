@@ -6,6 +6,7 @@ export default function FloatingSocialBar() {
       href="https://wa.me/919316753985"
       target="_blank"
       rel="noopener noreferrer"
+      className="floating-whatsapp-btn"
       aria-label="Chat on WhatsApp with Dr. Harshil Shah"
       title="Chat on WhatsApp"
       style={{

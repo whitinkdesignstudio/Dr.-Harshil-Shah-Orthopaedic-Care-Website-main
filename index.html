@@ -2,10 +2,17 @@
 <html lang="en">
 
 <head>
-  <!-- Google tag (GTM-TDTGKL7X) dataLayer init -->
+  <!-- Google tag (GTM-TDTGKL7X) dataLayer & Consent Mode v2 default (denied) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
     gtag('js', new Date());
   </script>
 
@@ -95,13 +102,6 @@
     media="(max-width: 768px)"
     fetchpriority="high"
   />
-  <link
-    rel="preload"
-    as="image"
-    href="/galleri/brochure/knee-replacement-guide.webp"
-    media="(max-width: 768px)"
-    fetchpriority="high"
-  />
 
   <!--
       Fonts: load only the weights actually used in the site.
@@ -136,7 +136,7 @@
           "honorificPrefix": "Dr.",
           "jobTitle": "Orthopaedic Surgeon & Joint Specialist",
           "description": "Fellowship-trained orthopaedic surgeon (HSS New York, MGH Boston) specialising in knee, hip and shoulder conditions including joint replacement, arthroscopy, and joint preservation in Ahmedabad, Gujarat.",
-          "medicalSpecialty": "Orthopedic Surgery",
+          "medicalSpecialty": "https://schema.org/Musculoskeletal",
           "knowsAbout": [
             "Knee Replacement Surgery",
             "Hip Replacement Surgery",
@@ -218,13 +218,22 @@
     }
   </script>
 
-  <!-- Deferred 3rd-party Analytics (GTM + Meta Pixel) so FCP/LCP are unblocked -->
+  <!-- Consent-gated Analytics (GTM + Meta Pixel load ONLY after explicit user consent) -->
   <script>
     (function () {
       var loaded = false;
-      function loadThirdPartyTags() {
+      function loadConsentedTags() {
         if (loaded) return;
         loaded = true;
+
+        if (typeof window.gtag === 'function') {
+          window.gtag('consent', 'update', {
+            ad_storage: 'granted',
+            ad_user_data: 'granted',
+            ad_personalization: 'granted',
+            analytics_storage: 'granted'
+          });
+        }
 
         // Google Tag Manager (GTM-TDTGKL7X)
         var gtm = document.createElement('script');
@@ -232,7 +241,7 @@
         gtm.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-TDTGKL7X';
         document.head.appendChild(gtm);
 
-        // Meta Pixel Code
+        // Meta Pixel Code (page view only; never pass condition/form data)
         !function(f,b,e,v,n,t,s)
         {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
         n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -245,21 +254,18 @@
         fbq('track', 'PageView');
       }
 
-      ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (evt) {
-        window.addEventListener(evt, loadThirdPartyTags, { once: true, passive: true });
-      });
-      window.addEventListener('load', function () {
-        setTimeout(loadThirdPartyTags, 2000);
-      });
+      window.__enableAnalyticsConsent = loadConsentedTags;
+
+      try {
+        if (window.localStorage && window.localStorage.getItem('dhs_analytics_consent') === 'granted') {
+          loadConsentedTags();
+        }
+      } catch (e) {}
     })();
   </script>
 </head>
 
 <body>
-  <!-- Meta Pixel (noscript) -->
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1836117594471066&ev=PageView&noscript=1"
-  /></noscript>
   <div id="root"></div>
   <script type="module" src="/src/main.jsx"></script>
 </body>

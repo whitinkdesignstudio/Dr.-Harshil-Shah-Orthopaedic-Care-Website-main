@@ -5,8 +5,14 @@
 ## Key Pages
 - [Home](https://www.drharshilshah.com/): Overview of clinical services, doctor credentials, patient testimonials, and appointment booking.
 - [About Dr. Harshil Shah](https://www.drharshilshah.com/about): Medical qualifications (MBBS, MS Orthopaedics), international fellowship training at Hospital for Special Surgery (HSS, New York) and Massachusetts General Hospital (MGH, Boston).
-- [Treatments & Specialisations](https://www.drharshilshah.com/treatments): Detailed procedures for knee replacement, hip preservation, shoulder arthroscopy, ACL reconstruction, and rotator cuff repairs.
-- [AVN & Hip Joint Preservation](https://www.drharshilshah.com/treatments/avn-joint-preservation): Core decompression, BMAC biological therapy, and hip preservation protocols for avascular necrosis.
+- [Treatments & Specialisations](https://www.drharshilshah.com/treatments): Overview of procedures for knee replacement, hip preservation, shoulder arthroscopy, ACL reconstruction, and rotator cuff repairs.
+- [Knee Replacement Surgery](https://www.drharshilshah.com/knee-replacement): Indications, non-surgical care, risks, and recovery timeline for total knee replacement.
+- [Robotic-Assisted Knee Replacement](https://www.drharshilshah.com/knee-replacement/robotic): How CT-assisted robotic planning (including SkyWalker™ at Curis Hospitals) supports alignment and bone preparation.
+- [Total Hip Replacement](https://www.drharshilshah.com/hip-replacement): Evaluation and surgical options for advanced hip arthritis and Stage 3–4 AVN.
+- [ACL Reconstruction & Sports Injuries](https://www.drharshilshah.com/sports-injury/acl-reconstruction): Arthroscopic ACL reconstruction, meniscus care, and return-to-sport timelines.
+- [Shoulder Arthroscopy](https://www.drharshilshah.com/shoulder/arthroscopy): Keyhole rotator cuff repair, shoulder instability, and frozen shoulder management.
+- [AVN & Hip Joint Preservation](https://www.drharshilshah.com/treatments/avn-joint-preservation): Stage-based non-surgical and core decompression protocols for avascular necrosis.
+- [Editorial Policy](https://www.drharshilshah.com/editorial-policy) & [Medical Review Policy](https://www.drharshilshah.com/medical-review-policy): Clinical review standards (Dr. Harshil Shah, GMC Reg. G-36119).
 - [Patient Education Guides](https://www.drharshilshah.com/patient-guides): Comprehensive recovery protocols, pre-op instructions, and joint wellness tips.
 - [Surgical Videos & OT Insights](https://www.drharshilshah.com/surgical-videos): Video guides and surgical explanations of minimally invasive procedures.
 - [Brochures & Resources](https://www.drharshilshah.com/brochures): Downloadable joint care booklets and surgical preparation brochures.

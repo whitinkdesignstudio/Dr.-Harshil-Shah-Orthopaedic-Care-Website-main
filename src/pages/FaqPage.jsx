@@ -139,6 +139,7 @@ export default function FaqPage() {
         title="Orthopaedic Surgery FAQs | Dr. Harshil Shah Ahmedabad"
         description="Find clear answers to common patient questions on knee replacement, hip surgery, shoulder arthroscopy, recovery timelines, and joint care in Ahmedabad."
         canonicalUrl="/faq"
+        ogImage="https://www.drharshilshah.com/doctor-knee-consultation.webp"
         keywords="orthopaedic surgery FAQ, Knee Pain Questions, recovery time hip replacement, second opinion doctor Ahmedabad, arthroscopy FAQ, Knee Replacement FAQs, Hip Replacement Recovery Time, Orthopedic Surgery Questions, ACL Injury FAQs, Shoulder Arthroscopy FAQs"
         schema={{
           '@context': 'https://schema.org',
