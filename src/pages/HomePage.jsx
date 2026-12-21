@@ -201,6 +201,51 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Clinical Highlights Stats Strip */}
+      <section aria-label="Clinical Experience Highlights" style={{ padding: '24px 0 8px' }}>
+        <div className="mock-shell">
+          <div className="v2-stats-card">
+            <div className="v2-stat-box">
+              <div className="v2-stat-info">
+                <strong>15+</strong>
+                <span className="v2-stat-title">Years of Experience</span>
+                <span className="v2-stat-sub">In advanced orthopaedic care</span>
+              </div>
+            </div>
+
+            <div className="v2-stat-divider" />
+
+            <div className="v2-stat-box">
+              <div className="v2-stat-info">
+                <strong>5000+</strong>
+                <span className="v2-stat-title">Patients Consulted</span>
+                <span className="v2-stat-sub">Across knee, hip &amp; shoulder care</span>
+              </div>
+            </div>
+
+            <div className="v2-stat-divider" />
+
+            <div className="v2-stat-box">
+              <div className="v2-stat-info">
+                <strong>1000+</strong>
+                <span className="v2-stat-title">Successful Surgeries</span>
+                <span className="v2-stat-sub">Joint replacement &amp; arthroscopy</span>
+              </div>
+            </div>
+
+            <div className="v2-stat-divider" />
+
+            <div className="v2-stat-box">
+              <div className="v2-stat-info">
+                <strong>HSS &amp; MGH</strong>
+                <span className="v2-stat-title">Fellowship Trained</span>
+                <span className="v2-stat-sub">New York &amp; Boston, USA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* =========================================================================
           3. CONDITIONS & CARE - CONDITIONS I TREAT (WITH EXACT MATCHING LOGOS)
           ========================================================================= */}
