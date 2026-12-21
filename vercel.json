@@ -8,7 +8,8 @@
     { "source": "/avn", "destination": "/treatments/avn-joint-preservation", "permanent": true },
     { "source": "/treatment", "destination": "/treatments", "permanent": true },
     { "source": "/brochure", "destination": "/brochures", "permanent": true },
-    { "source": "/patient-guide", "destination": "/patient-guides", "permanent": true }
+    { "source": "/patient-guide", "destination": "/patient-guides", "permanent": true },
+    { "source": "/shoulder-replacement", "destination": "/shoulder/arthroscopy", "permanent": true }
   ],
   "headers": [
     {

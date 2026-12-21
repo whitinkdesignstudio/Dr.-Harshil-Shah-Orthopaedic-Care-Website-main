@@ -136,6 +136,10 @@ export default function Footer() {
         {/* Patient Help Col */}
         <div className="footer-nav-col footer-help-col">
           <p className="footer-label">Patient Help</p>
+          <Link to="/about/hospitals">Hospitals &amp; OPD Timings</Link>
+          <Link to="/locations/curis-bodakdev">Curis Hospitals, Bodakdev</Link>
+          <Link to="/patients-from-outside-ahmedabad">Patients Outside Ahmedabad</Link>
+          <Link to="/second-opinion">Second Opinion Review</Link>
           <Link to="/appointment">Book Appointment</Link>
           <Link to="/faq">Common Questions</Link>
           <Link to="/editorial-policy">Editorial Policy</Link>
@@ -179,7 +183,7 @@ export default function Footer() {
           </a>
           <a
             className="footer-contact-email"
-            href="mailto:drharshilshah25@gmail.com"
+            href="mailto:contact@drharshilshah.com"
           >
             <span className="footer-contact-icon">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -188,19 +192,13 @@ export default function Footer() {
               </svg>
             </span>
             <span className="footer-contact-text">
-              drharshilshah25@gmail.com
+              contact@drharshilshah.com
             </span>
           </a>
 
-          <a
-            href="tel:+919316753985"
-            className="footer-emergency-link"
-            title="Call +91 93167 53985 for emergency assistance"
-            style={{ marginTop: '12px' }}
-          >
-            <span className="footer-emergency-pulse" aria-hidden="true"></span>
-            <span>24 Hours Open for Emergency</span>
-          </a>
+          <p style={{ fontSize: '0.82rem', color: '#cbd5e1', marginTop: '10px', lineHeight: 1.5 }}>
+            OPD Hours: Mon–Sat · 10:00 AM – 1:00 PM &amp; 5:00 PM – 7:00 PM (Curis Hospitals, Bodakdev)
+          </p>
         </div>
       </div>
 

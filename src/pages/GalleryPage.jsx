@@ -136,16 +136,6 @@ export default function GalleryPage() {
       category: 'professional-journey'
     },
     {
-      id: 16,
-      src: `${CLINICAL_IMG_BASE}dr-harshil-shah-healthcare-recognition.webp`,
-      tag: 'Professional Journey',
-      title: 'Times Healthcare Leaders Gujarat Award',
-      subtitle: 'Recognition & honors presented by Optimal Media Solutions (Times of India)',
-      size: 'small', // 1x1
-      anim: 'bottom-to-top',
-      category: 'professional-journey'
-    },
-    {
       id: 17,
       src: `${CLINICAL_IMG_BASE}dr-harshil-shah-faculty-interaction.webp`,
       tag: 'Academic & Training',

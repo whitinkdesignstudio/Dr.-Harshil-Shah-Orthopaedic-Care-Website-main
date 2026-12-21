@@ -95,18 +95,18 @@ export default function PatientGuidesPage() {
           '@context': 'https://schema.org',
           '@graph': [
             {
-              '@type': 'HowTo',
-              name: 'Orthopaedic Patient Treatment & Recovery Journey',
+              '@type': 'MedicalWebPage',
+              '@id': 'https://www.drharshilshah.com/patient-guides#page',
+              name: 'Patient Journey & Treatment Guide | Dr. Harshil Shah',
+              url: 'https://www.drharshilshah.com/patient-guides',
               description: 'Step-by-step preparation and recovery protocol for orthopaedic procedures.',
-              step: PATIENT_GUIDE_STEPS.map((s) => ({
-                '@type': 'HowToStep',
-                position: s.step,
-                name: s.title,
-                itemListElement: s.points.map((p) => ({
-                  '@type': 'HowToDirection',
-                  text: p
-                }))
-              }))
+              inLanguage: 'en-IN',
+              lastReviewed: '2026-12-16',
+              reviewedBy: {
+                '@type': 'Person',
+                '@id': 'https://www.drharshilshah.com/#physician',
+                name: 'Dr. Harshil Shah'
+              }
             },
             {
               '@type': 'BreadcrumbList',

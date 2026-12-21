@@ -66,8 +66,11 @@ export default function PrivacyPolicyPage() {
         <h2 style={{ fontSize: '1.4rem', fontWeight: 600, color: '#146c72', marginBottom: '10px' }}>
           4. Digital Personal Data Protection (DPDP) Act, 2023 Compliance
         </h2>
-        <p>
-          All electronic patient records and personal health data collected through this website are processed in accordance with India’s Digital Personal Data Protection (DPDP) Act, 2023. You have the right to request access, correction, or deletion of your uploaded health records by contacting our clinic data desk.
+        <p style={{ marginTop: '10px' }}>
+          All electronic patient records and personal health data collected through this website are processed in accordance with India&apos;s Digital Personal Data Protection (DPDP) Act, 2023. Appointment enquiry data is retained only for as long as necessary to coordinate your consultation or meet applicable clinical/statutory record-keeping obligations, and is never used for targeted advertising.
+        </p>
+        <p style={{ marginTop: '10px' }}>
+          You may withdraw consent or request access, correction, or deletion of your inquiry data at any time by contacting our Grievance &amp; Data Desk at <a href="mailto:contact@drharshilshah.com" style={{ color: '#146c72', fontWeight: 600 }}>contact@drharshilshah.com</a> or <a href="tel:+919316753985" style={{ color: '#146c72', fontWeight: 600 }}>+91 93167 53985</a>.
         </p>
       </section>
 

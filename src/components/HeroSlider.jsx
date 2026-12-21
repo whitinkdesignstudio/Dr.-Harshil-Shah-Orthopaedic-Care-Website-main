@@ -257,7 +257,7 @@ export default function HeroSlider() {
             {/* Stat 3 */}
             <div className="v2-stat-box">
               <div className="v2-stat-info">
-                <strong>2000+</strong>
+                <strong>1000+</strong>
                 <span className="v2-stat-title">Successful Procedures</span>
                 <span className="v2-stat-sub">Across joint & sports conditions</span>
               </div>

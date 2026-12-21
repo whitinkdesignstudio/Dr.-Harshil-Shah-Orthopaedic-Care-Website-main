@@ -3,7 +3,7 @@
 > Dr. Harshil Shah is an orthopaedic surgeon in Ahmedabad, Gujarat, specialising in knee, hip, and shoulder conditions, including robotic-assisted joint replacement, keyhole arthroscopy, joint preservation, and sports injury rehabilitation.
 
 ## Key Pages
-- [Home](https://www.drharshilshah.com/): Overview of clinical services, doctor credentials, patient testimonials, and appointment booking.
+- [Home](https://www.drharshilshah.com/): Overview of clinical services, doctor credentials (MS Ortho, HSS New York, MGH Boston, Reg. G-36119), consulting hospitals, and appointment booking.
 - [About Dr. Harshil Shah](https://www.drharshilshah.com/about): Medical qualifications (MBBS, MS Orthopaedics), international fellowship training at Hospital for Special Surgery (HSS, New York) and Massachusetts General Hospital (MGH, Boston).
 - [Treatments & Specialisations](https://www.drharshilshah.com/treatments): Overview of procedures for knee replacement, hip preservation, shoulder arthroscopy, ACL reconstruction, and rotator cuff repairs.
 - [Knee Replacement Surgery](https://www.drharshilshah.com/knee-replacement): Indications, non-surgical care, risks, and recovery timeline for total knee replacement.
@@ -12,6 +12,10 @@
 - [ACL Reconstruction & Sports Injuries](https://www.drharshilshah.com/sports-injury/acl-reconstruction): Arthroscopic ACL reconstruction, meniscus care, and return-to-sport timelines.
 - [Shoulder Arthroscopy](https://www.drharshilshah.com/shoulder/arthroscopy): Keyhole rotator cuff repair, shoulder instability, and frozen shoulder management.
 - [AVN & Hip Joint Preservation](https://www.drharshilshah.com/treatments/avn-joint-preservation): Stage-based non-surgical and core decompression protocols for avascular necrosis.
+- [Qualifications & Fellowships](https://www.drharshilshah.com/about/qualifications) & [Consulting Hospitals](https://www.drharshilshah.com/about/hospitals): Verified degrees, GMC Reg. G-36119, and OPD schedules.
+- [Curis Hospitals, Bodakdev](https://www.drharshilshah.com/locations/curis-bodakdev) & [Patients Outside Ahmedabad](https://www.drharshilshah.com/patients-from-outside-ahmedabad): Primary clinic details and outstation consultation planning.
+- [Second Opinion Review](https://www.drharshilshah.com/second-opinion): Independent evaluation for joint replacement, AVN, ACL, and shoulder conditions.
+- [Knee Replacement Cost Factors](https://www.drharshilshah.com/knee-replacement/cost-factors), [Robotic vs Conventional](https://www.drharshilshah.com/knee-replacement/robotic-vs-conventional) & [Knee Recovery (ERAS)](https://www.drharshilshah.com/knee-replacement/recovery).
 - [Editorial Policy](https://www.drharshilshah.com/editorial-policy) & [Medical Review Policy](https://www.drharshilshah.com/medical-review-policy): Clinical review standards (Dr. Harshil Shah, GMC Reg. G-36119).
 - [Patient Education Guides](https://www.drharshilshah.com/patient-guides): Comprehensive recovery protocols, pre-op instructions, and joint wellness tips.
 - [Surgical Videos & OT Insights](https://www.drharshilshah.com/surgical-videos): Video guides and surgical explanations of minimally invasive procedures.

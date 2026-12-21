@@ -28,6 +28,7 @@ import HipReplacementPage from './pages/HipReplacementPage';
 import AclReconstructionPage from './pages/AclReconstructionPage';
 import ShoulderArthroscopyPage from './pages/ShoulderArthroscopyPage';
 import EditorialPolicyPage from './pages/EditorialPolicyPage';
+import ClusterPage from './pages/ClusterPage';
 import ThankYouPage from './pages/ThankYouPage';
 import NotFoundPage from './pages/NotFoundPage';
 
@@ -52,12 +53,29 @@ export function render(url) {
                 <Routes>
                   <Route path="/" element={<HomePage />} />
                   <Route path="/about" element={<AboutPage />} />
+                  <Route path="/about/qualifications" element={<ClusterPage routeKey="/about/qualifications" />} />
+                  <Route path="/about/hospitals" element={<ClusterPage routeKey="/about/hospitals" />} />
+                  <Route path="/locations/curis-bodakdev" element={<ClusterPage routeKey="/locations/curis-bodakdev" />} />
+                  <Route path="/patients-from-outside-ahmedabad" element={<ClusterPage routeKey="/patients-from-outside-ahmedabad" />} />
+                  <Route path="/second-opinion" element={<ClusterPage routeKey="/second-opinion" />} />
                   <Route path="/treatments" element={<TreatmentsPage />} />
                   <Route path="/knee-replacement" element={<KneeReplacementPage />} />
+                  <Route path="/knee-replacement/total-knee-replacement" element={<ClusterPage routeKey="/knee-replacement/total-knee-replacement" />} />
                   <Route path="/knee-replacement/robotic" element={<RoboticKneePage />} />
+                  <Route path="/knee-replacement/robotic-vs-conventional" element={<ClusterPage routeKey="/knee-replacement/robotic-vs-conventional" />} />
+                  <Route path="/knee-replacement/cost-factors" element={<ClusterPage routeKey="/knee-replacement/cost-factors" />} />
+                  <Route path="/knee-replacement/recovery" element={<ClusterPage routeKey="/knee-replacement/recovery" />} />
                   <Route path="/hip-replacement" element={<HipReplacementPage />} />
+                  <Route path="/hip-replacement/total-hip-replacement" element={<ClusterPage routeKey="/hip-replacement/total-hip-replacement" />} />
+                  <Route path="/hip-replacement/recovery" element={<ClusterPage routeKey="/hip-replacement/recovery" />} />
+                  <Route path="/avn-hip/treatment-options" element={<ClusterPage routeKey="/avn-hip/treatment-options" />} />
+                  <Route path="/sports-injury" element={<ClusterPage routeKey="/sports-injury" />} />
                   <Route path="/sports-injury/acl-reconstruction" element={<AclReconstructionPage />} />
+                  <Route path="/sports-injury/meniscus-tear" element={<ClusterPage routeKey="/sports-injury/meniscus-tear" />} />
+                  <Route path="/shoulder" element={<ClusterPage routeKey="/shoulder" />} />
                   <Route path="/shoulder/arthroscopy" element={<ShoulderArthroscopyPage />} />
+                  <Route path="/shoulder/rotator-cuff-repair" element={<ClusterPage routeKey="/shoulder/rotator-cuff-repair" />} />
+                  <Route path="/conditions/knee-pain" element={<ClusterPage routeKey="/conditions/knee-pain" />} />
                   <Route path="/treatments/avn-joint-preservation" element={<AVNPreservationPage />} />
                   <Route path="/brochures" element={<BrochuresPage />} />
                   <Route path="/patient-guides" element={<PatientGuidesPage />} />

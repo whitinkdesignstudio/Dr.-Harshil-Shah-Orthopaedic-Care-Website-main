@@ -8,21 +8,21 @@ import { faqData } from '../data/faqData';
 const conditionsData = [
   {
     id: 'knee',
-    link: '/treatments#knee',
+    link: '/knee-replacement',
     image: '/galleri/brochure/knee-replacement-guide.webp',
     title: 'Knee Conditions',
     desc: 'Osteoarthritis, ACL & multi-ligament injuries, meniscus tears, cartilage defects, and malalignment.',
   },
   {
     id: 'hip',
-    link: '/treatments#hip',
+    link: '/hip-replacement',
     image: '/galleri/brochure/hip-conditions-ground.webp',
     title: 'Hip Conditions',
     desc: 'Osteoarthritis, avascular necrosis (AVN), femoroacetabular impingement (FAI), and joint preservation.',
   },
   {
     id: 'shoulder',
-    link: '/treatments#shoulder',
+    link: '/shoulder/arthroscopy',
     image: '/galleri/brochure/shoulder-arthroscopy-guide.webp',
     title: 'Shoulder Conditions',
     desc: 'Rotator cuff tears, recurrent instability, frozen shoulder, cuff-tear arthropathy, and arthritis.',
@@ -95,21 +95,66 @@ export default function HomePage() {
   return (
     <div className="mock-home">
       <SEO
-        title="Dr. Harshil Shah | Orthopaedic Surgeon, Ahmedabad"
+        title="Orthopaedic Surgeon in Ahmedabad | Dr. Harshil Shah"
         description="Fellowship-trained in joint replacement and arthroscopy (HSS New York, MGH Boston). Knee, hip and shoulder care in Ahmedabad."
-        keywords="Dr Harshil Shah, orthopaedic surgeon in Ahmedabad, joint replacement surgeon Ahmedabad, knee replacement Ahmedabad, hip replacement Ahmedabad, shoulder arthroscopy Ahmedabad, AVN joint preservation, Orthopedic Doctor in Ahmedabad, Orthopedic Surgeon in Ahmedabad, Best Orthopedic Surgeon in Ahmedabad, Best Orthopedic Doctor in Ahmedabad, Orthopedic Specialist in Ahmedabad, Joint Replacement Surgeon in Ahmedabad, Knee Replacement Surgeon in Ahmedabad, Hip Replacement Surgeon in Ahmedabad, Knee Pain Doctor in Ahmedabad"
+        keywords="Dr Harshil Shah, orthopaedic surgeon in Ahmedabad, joint replacement surgeon Ahmedabad, knee replacement Ahmedabad, hip replacement Ahmedabad, shoulder arthroscopy Ahmedabad, AVN joint preservation, robotic knee replacement Ahmedabad, ACL reconstruction Ahmedabad"
         ogImage="https://www.drharshilshah.com/galleri/homepage-herosection.webp"
         canonicalUrl="/"
         schema={{
           '@context': 'https://schema.org',
-          '@type': 'WebSite',
-          name: 'Dr. Harshil Shah Orthopaedic Care',
-          url: 'https://www.drharshilshah.com/',
-          description: 'Specialist orthopaedic care for knee, hip, and shoulder conditions in Ahmedabad, Gujarat.',
-          publisher: {
-            '@type': 'Physician',
-            name: 'Dr. Harshil Shah'
-          }
+          '@graph': [
+            {
+              '@type': 'WebSite',
+              '@id': 'https://www.drharshilshah.com/#website',
+              name: 'Dr. Harshil Shah Orthopaedic Care',
+              url: 'https://www.drharshilshah.com/',
+              description: 'Specialist orthopaedic care for knee, hip, and shoulder conditions in Ahmedabad, Gujarat.',
+              publisher: { '@id': 'https://www.drharshilshah.com/#physician' }
+            },
+            {
+              '@type': 'Person',
+              '@id': 'https://www.drharshilshah.com/#physician',
+              name: 'Dr. Harshil Shah',
+              honorificPrefix: 'Dr.',
+              jobTitle: 'Orthopaedic Surgeon',
+              url: 'https://www.drharshilshah.com/',
+              image: 'https://www.drharshilshah.com/doctor-hero-office.webp',
+              alumniOf: [
+                { '@type': 'CollegeOrUniversity', name: 'NHL Municipal Medical College, Ahmedabad' },
+                { '@type': 'Hospital', name: 'Hospital for Special Surgery (HSS), New York, USA' },
+                { '@type': 'Hospital', name: 'Massachusetts General Hospital (MGH), Boston, USA' }
+              ],
+              sameAs: [
+                'https://www.instagram.com/drharshilshah_/',
+                'https://www.linkedin.com/in/harshil-shah-45b730321/',
+                'https://www.youtube.com/@drharshilshahh'
+              ],
+              worksFor: { '@id': 'https://www.drharshilshah.com/#practice' }
+            },
+            {
+              '@type': 'Physician',
+              '@id': 'https://www.drharshilshah.com/#practice',
+              name: 'Dr. Harshil Shah - Orthopaedic Surgeon',
+              url: 'https://www.drharshilshah.com/',
+              medicalSpecialty: 'https://schema.org/Musculoskeletal',
+              telephone: '+91-93167-53985',
+              email: 'contact@drharshilshah.com',
+              address: {
+                '@type': 'PostalAddress',
+                streetAddress: 'Curis Hospitals, Sindhubhavan Road, Bodakdev',
+                addressLocality: 'Ahmedabad',
+                addressRegion: 'Gujarat',
+                postalCode: '380054',
+                addressCountry: 'IN'
+              },
+              geo: {
+                '@type': 'GeoCoordinates',
+                latitude: '23.0450',
+                longitude: '72.5074'
+              },
+              employee: { '@id': 'https://www.drharshilshah.com/#physician' }
+            }
+          ]
         }}
       />
 
@@ -122,7 +167,7 @@ export default function HomePage() {
             alt="Dr. Harshil Shah - Hip, Knee &amp; Shoulder Surgeon"
             style={{ width: '100%', height: 'auto', display: 'block' }}
             loading="eager"
-            fetchPriority="high"
+            fetchpriority="high"
             decoding="async"
             width="2172"
             height="724"
@@ -404,96 +449,6 @@ export default function HomePage() {
                 </li>
               </ul>
 
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-      {/* =========================================================================
-          5. RESEARCH & PUBLICATIONS
-          ========================================================================= */}
-      <section className="mock-publications-section" id="publications" aria-label="Research & Publications">
-        <div className="mock-shell">
-          <div className="mock-publications-inline-wrap">
-            <h2 className="mock-title mock-publications-title">Research & Clinical Publications</h2>
-            <div className="mock-toi-inline-card">
-              <img
-                src="/times-of-india-health.webp"
-                alt="The Times of India Health+"
-                className="mock-toi-logo-img-sm"
-                loading="lazy"
-                width="120"
-                height="40"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-
-
-
-      {/* =========================================================================
-          7. ENHANCED RECOVERY PATHWAY (ERAS)
-          ========================================================================= */}
-      <section className="mock-daycare-section" id="eras" aria-label="Enhanced Recovery After Surgery">
-        <div className="mock-shell">
-          <h2 className="mock-title" style={{ textAlign: 'left', color: '#000000', marginLeft: 0 }}>Enhanced Recovery Pathway (ERAS)</h2>
-        <br />
-          <div className="mock-daycare-box">
-            
-            {/* Left Content */}
-            <div className="mock-daycare-left">
-              <p>
-                Enhanced Recovery After Surgery (ERAS) is an evidence-based clinical protocol combining pre-operative preparation, modern anaesthesia, multimodal pain management, and early mobilisation. In suitable candidates, it supports early weight-bearing and reduced hospital stay.
-              </p>
-            </div>
-
-            {/* Right: 3D Joint Model in Circular Ring with Round Badges surrounding it */}
-            <div className="mock-daycare-showcase">
-              {/* Left Badges */}
-              <div className="mock-daycare-badge-col mock-badge-col-left">
-                <div className="mock-daycare-pill mock-pill-round">
-                  <span className="mock-pill-dot" />
-                  <span>Multimodal Pain Control</span>
-                </div>
-
-                <div className="mock-daycare-pill mock-pill-round">
-                  <span className="mock-pill-dot" />
-                  <span>Shorter Hospital Stay</span>
-                </div>
-              </div>
-
-              {/* Center: 3D Knee Joint visual in glowing circular ring */}
-              <div className="mock-daycare-center">
-                <div className="mock-daycare-ring">
-                  <img
-                    src="/knee-motion-v2.webp"
-                    srcSet="/responsive/knee-motion-v2-400w.webp 400w, /responsive/knee-motion-v2-800w.webp 800w"
-                    sizes="(max-width: 768px) 220px, 260px"
-                    alt="Knee joint anatomical model"
-                    className="mock-daycare-joint-img"
-                    loading="lazy"
-                    width="260"
-                    height="260"
-                  />
-                </div>
-              </div>
-
-              {/* Right Badges */}
-              <div className="mock-daycare-badge-col mock-badge-col-right">
-                <div className="mock-daycare-pill mock-pill-round">
-                  <span className="mock-pill-dot" />
-                  <span>Early Mobilisation</span>
-                </div>
-
-                <div className="mock-daycare-pill mock-pill-round">
-                  <span className="mock-pill-dot" />
-                  <span>Targeted Protocol</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>

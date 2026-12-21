@@ -42,6 +42,7 @@ const HipReplacementPage = lazyWithRetry(() => import('./pages/HipReplacementPag
 const AclReconstructionPage = lazyWithRetry(() => import('./pages/AclReconstructionPage'));
 const ShoulderArthroscopyPage = lazyWithRetry(() => import('./pages/ShoulderArthroscopyPage'));
 const EditorialPolicyPage = lazyWithRetry(() => import('./pages/EditorialPolicyPage'));
+const ClusterPage = lazyWithRetry(() => import('./pages/ClusterPage'));
 const ThankYouPage = lazyWithRetry(() => import('./pages/ThankYouPage'));
 const NotFoundPage = lazyWithRetry(() => import('./pages/NotFoundPage'));
 
@@ -101,12 +102,30 @@ export default function App() {
             <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/about" element={<AboutPage />} />
+              <Route path="/about/qualifications" element={<ClusterPage routeKey="/about/qualifications" />} />
+              <Route path="/about/hospitals" element={<ClusterPage routeKey="/about/hospitals" />} />
+              <Route path="/locations/curis-bodakdev" element={<ClusterPage routeKey="/locations/curis-bodakdev" />} />
+              <Route path="/patients-from-outside-ahmedabad" element={<ClusterPage routeKey="/patients-from-outside-ahmedabad" />} />
+              <Route path="/second-opinion" element={<ClusterPage routeKey="/second-opinion" />} />
               <Route path="/treatments" element={<TreatmentsPage />} />
               <Route path="/knee-replacement" element={<KneeReplacementPage />} />
+              <Route path="/knee-replacement/total-knee-replacement" element={<ClusterPage routeKey="/knee-replacement/total-knee-replacement" />} />
               <Route path="/knee-replacement/robotic" element={<RoboticKneePage />} />
+              <Route path="/knee-replacement/robotic-vs-conventional" element={<ClusterPage routeKey="/knee-replacement/robotic-vs-conventional" />} />
+              <Route path="/knee-replacement/cost-factors" element={<ClusterPage routeKey="/knee-replacement/cost-factors" />} />
+              <Route path="/knee-replacement/recovery" element={<ClusterPage routeKey="/knee-replacement/recovery" />} />
               <Route path="/hip-replacement" element={<HipReplacementPage />} />
+              <Route path="/hip-replacement/total-hip-replacement" element={<ClusterPage routeKey="/hip-replacement/total-hip-replacement" />} />
+              <Route path="/hip-replacement/recovery" element={<ClusterPage routeKey="/hip-replacement/recovery" />} />
+              <Route path="/avn-hip/treatment-options" element={<ClusterPage routeKey="/avn-hip/treatment-options" />} />
+              <Route path="/sports-injury" element={<ClusterPage routeKey="/sports-injury" />} />
               <Route path="/sports-injury/acl-reconstruction" element={<AclReconstructionPage />} />
+              <Route path="/sports-injury/meniscus-tear" element={<ClusterPage routeKey="/sports-injury/meniscus-tear" />} />
+              <Route path="/shoulder" element={<ClusterPage routeKey="/shoulder" />} />
               <Route path="/shoulder/arthroscopy" element={<ShoulderArthroscopyPage />} />
+              <Route path="/shoulder/rotator-cuff-repair" element={<ClusterPage routeKey="/shoulder/rotator-cuff-repair" />} />
+              <Route path="/shoulder-replacement" element={<Navigate to="/shoulder/arthroscopy" replace />} />
+              <Route path="/conditions/knee-pain" element={<ClusterPage routeKey="/conditions/knee-pain" />} />
               <Route path="/treatments/avn-joint-preservation" element={<AVNPreservationPage />} />
               <Route path="/avn-joint-preservation" element={<Navigate to="/treatments/avn-joint-preservation" replace />} />
               <Route path="/avn" element={<Navigate to="/treatments/avn-joint-preservation" replace />} />
@@ -116,11 +135,11 @@ export default function App() {
               <Route path="/patient-guides" element={<PatientGuidesPage />} />
               <Route path="/patient-guide" element={<Navigate to="/patient-guides" replace />} />
               <Route path="/gallery" element={<GalleryPage />} />
-              <Route path="/operation-theatre" element={<SurgicalVideosPage />} />
+              <Route path="/operation-theatre" element={<Navigate to="/surgical-videos" replace />} />
               <Route path="/surgical-videos" element={<SurgicalVideosPage />} />
-              <Route path="/gallery/operation" element={<SurgicalVideosPage />} />
+              <Route path="/gallery/operation" element={<Navigate to="/surgical-videos" replace />} />
               <Route path="/faq" element={<FaqPage />} />
-              <Route path="/contact" element={<ContactPage />} />
+              <Route path="/contact" element={<Navigate to="/appointment" replace />} />
               <Route path="/appointment" element={<AppointmentPage />} />
               <Route path="/appointment/thank-you" element={<ThankYouPage />} />
               <Route path="/privacy" element={<PrivacyPolicyPage />} />
