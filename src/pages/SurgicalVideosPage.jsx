@@ -220,15 +220,40 @@ export const surgicalVideos = [
     tag: 'Wound Care',
     desc: 'Multi-layer sub-cuticular waterproof suture closure promoting minimal cosmetic scarring.',
     badge: '18 / Cosmetic Closure'
+  },
+  {
+    id: 19,
+    file: 'A001_12041055_C570.MP4',
+    src: `${VIDEO_BASE}A001_12041055_C570.MP4`,
+    poster: `${VIDEO_BASE}thumbnails/A001_12041055_C570.webp`,
+    title: 'Patient Testimonial — Recovery Experience',
+    category: 'testimonials',
+    categoryName: 'Patient Testimonials',
+    tag: 'Patient Testimonial',
+    desc: 'Patient sharing their consultation, surgical care, and post-operative recovery journey.',
+    badge: '19 / Patient Story'
+  },
+  {
+    id: 20,
+    file: 'A001_10241358_C561.MP4',
+    src: `${VIDEO_BASE}A001_10241358_C561.MP4`,
+    poster: `${VIDEO_BASE}thumbnails/A001_10241358_C561.webp`,
+    title: 'Clinical Follow-Up & Post-Operative Assessment',
+    category: 'testimonials',
+    categoryName: 'Patient Testimonials',
+    tag: 'Patient Care',
+    desc: 'Dr. Harshil Shah conducting a post-operative mobility check and recovery assessment.',
+    badge: '20 / Patient Care'
   }
 ];
 
 const categories = [
-  { id: 'all', label: 'All Procedures', shortLabel: 'All Procedures', count: 18 },
+  { id: 'all', label: 'All Procedures', shortLabel: 'All Procedures', count: 20 },
   { id: 'knee', label: 'Knee & Robotic Surgery', shortLabel: 'Knee & Robotic', count: 8 },
   { id: 'hip', label: 'Hip & Reconstruction', shortLabel: 'Hip & Joint', count: 4 },
   { id: 'shoulder', label: 'Shoulder & Sports Medicine', shortLabel: 'Shoulder & Sports', count: 3 },
-  { id: 'theatre', label: 'Surgical Theatre & Techniques', shortLabel: 'Surgical Theatre', count: 3 }
+  { id: 'theatre', label: 'Surgical Theatre & Techniques', shortLabel: 'Surgical Theatre', count: 3 },
+  { id: 'testimonials', label: 'Patient Testimonials', shortLabel: 'Testimonials', count: 2 }
 ];
 
 // High-performance video card: loads 30KB WebP poster instantly, previews video smoothly on hover
@@ -258,15 +283,17 @@ function LazyVideoCard({ video, onSelect }) {
     >
       <div className="surgical-card-media">
         {/* Instant WebP Poster Image */}
-        <img
-          src={video.poster}
-          alt={video.title}
-          loading="lazy"
-          className="surgical-card-poster"
-        />
+        {video.poster && (
+          <img
+            src={video.poster}
+            alt={video.title}
+            loading="lazy"
+            className="surgical-card-poster"
+          />
+        )}
 
-        {/* Video stream mounted on hover only — zero network bloat on page load */}
-        {isHovered && (
+        {/* Video stream mounted on hover (or directly when no poster exists) */}
+        {(isHovered || !video.poster) && (
           <video
             ref={videoRef}
             src={video.src}
@@ -275,7 +302,7 @@ function LazyVideoCard({ video, onSelect }) {
             playsInline
             preload="metadata"
             onCanPlay={() => setVideoReady(true)}
-            className={`surgical-card-video ${videoReady ? 'is-playing' : ''}`}
+            className={`surgical-card-video ${videoReady || !video.poster ? 'is-playing' : ''}`}
           />
         )}
 

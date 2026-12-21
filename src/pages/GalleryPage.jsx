@@ -340,7 +340,7 @@ export default function GalleryPage() {
                 style={{ textDecoration: 'none' }}
               >
                 <span className="faq-topic-tab-name">Surgical &amp; OT Videos</span>
-                <span className="faq-topic-tab-count" style={{ background: '#e0f2f1', color: '#146c72', fontWeight: 800 }}>18</span>
+                <span className="faq-topic-tab-count" style={{ background: '#e0f2f1', color: '#146c72', fontWeight: 800 }}>20</span>
               </Link>
             </div>
 
