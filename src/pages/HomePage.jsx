@@ -97,7 +97,7 @@ export default function HomePage() {
       <SEO
         title="Orthopaedic Surgeon in Ahmedabad | Dr. Harshil Shah"
         description="Fellowship-trained in joint replacement and arthroscopy (HSS New York, MGH Boston). Knee, hip and shoulder care in Ahmedabad."
-        keywords="Dr Harshil Shah, orthopaedic surgeon in Ahmedabad, joint replacement surgeon Ahmedabad, knee replacement Ahmedabad, hip replacement Ahmedabad, shoulder arthroscopy Ahmedabad, AVN joint preservation, robotic knee replacement Ahmedabad, ACL reconstruction Ahmedabad"
+        keywords="Dr Harshil Shah, orthopaedic surgeon in Ahmedabad, orthopaedic doctor near me, orthopedic surgeon near me, knee specialist near me, orthopaedic surgeon in Bodakdev, orthopaedic doctor Sindhubhavan Road, joint replacement surgeon SG Highway, orthopaedic doctor near Thaltej, orthopaedic doctor near Vastrapur, orthopaedic doctor near Satellite, orthopaedic doctor near Prahlad Nagar, orthopaedic doctor near Memnagar, orthopaedic doctor near Bopal, joint replacement surgeon Ahmedabad, knee replacement Ahmedabad, hip replacement Ahmedabad, shoulder arthroscopy Ahmedabad, AVN joint preservation, robotic knee replacement Ahmedabad, ACL reconstruction Ahmedabad"
         ogImage="https://www.drharshilshah.com/galleri/homepage-herosection.webp"
         canonicalUrl="/"
         schema={{
@@ -171,18 +171,30 @@ export default function HomePage() {
                 latitude: '23.0450',
                 longitude: '72.5074'
               },
-              areaServed: {
-                '@type': 'City',
-                name: 'Ahmedabad',
-                containedInPlace: {
-                  '@type': 'State',
-                  name: 'Gujarat',
+              areaServed: [
+                {
+                  '@type': 'City',
+                  name: 'Ahmedabad',
                   containedInPlace: {
-                    '@type': 'Country',
-                    name: 'India'
+                    '@type': 'State',
+                    name: 'Gujarat',
+                    containedInPlace: {
+                      '@type': 'Country',
+                      name: 'India'
+                    }
                   }
-                }
-              },
+                },
+                { '@type': 'Place', name: 'Bodakdev, Ahmedabad' },
+                { '@type': 'Place', name: 'Sindhubhavan Road, Ahmedabad' },
+                { '@type': 'Place', name: 'Thaltej, Ahmedabad' },
+                { '@type': 'Place', name: 'Vastrapur, Ahmedabad' },
+                { '@type': 'Place', name: 'Satellite, Ahmedabad' },
+                { '@type': 'Place', name: 'Prahlad Nagar, Ahmedabad' },
+                { '@type': 'Place', name: 'Memnagar, Ahmedabad' },
+                { '@type': 'Place', name: 'SG Highway, Ahmedabad' },
+                { '@type': 'Place', name: 'Bopal, Ahmedabad' },
+                { '@type': 'Place', name: 'Bapunagar, Ahmedabad' }
+              ],
               openingHoursSpecification: [
                 {
                   '@type': 'OpeningHoursSpecification',

@@ -412,7 +412,7 @@ export default function AppointmentPage() {
         description="Schedule an in-clinic consultation or second opinion review with Dr. Harshil Shah at Curis Hospitals, Ahmedabad. Call +91 93167 53985 or book online."
         canonicalUrl="/appointment"
         ogImage="https://www.drharshilshah.com/contact-hero-doctor.webp"
-        keywords="orthopaedic doctor appointment Ahmedabad, Dr Harshil Shah contact, Curis Hospitals Bodakdev, knee doctor booking, Orthopedic Doctor Appointment Ahmedabad, Dr Harshil Shah Appointment, Dr Harshil Shah Contact Number, Orthopedic Doctor Near Me, Orthopedic Surgeon Near Me, Knee Specialist Near Me, Joint Replacement Doctor Ahmedabad"
+        keywords="orthopaedic doctor appointment Ahmedabad, Dr Harshil Shah contact, Curis Hospitals Bodakdev, Sindhubhavan Road orthopaedic doctor, knee doctor booking, Orthopedic Doctor Appointment Ahmedabad, Dr Harshil Shah Appointment, Dr Harshil Shah Contact Number, Orthopedic Doctor Near Me, Orthopedic Surgeon Near Me, Knee Specialist Near Me, orthopaedic doctor near Thaltej, orthopaedic doctor near Vastrapur, orthopaedic doctor near Satellite, orthopaedic doctor near Prahlad Nagar, orthopaedic doctor near SG Highway, Joint Replacement Doctor Ahmedabad"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [
@@ -443,18 +443,30 @@ export default function AppointmentPage() {
                 postalCode: '380054',
                 addressCountry: 'IN'
               },
-              areaServed: {
-                '@type': 'City',
-                name: 'Ahmedabad',
-                containedInPlace: {
-                  '@type': 'State',
-                  name: 'Gujarat',
+              areaServed: [
+                {
+                  '@type': 'City',
+                  name: 'Ahmedabad',
                   containedInPlace: {
-                    '@type': 'Country',
-                    name: 'India'
+                    '@type': 'State',
+                    name: 'Gujarat',
+                    containedInPlace: {
+                      '@type': 'Country',
+                      name: 'India'
+                    }
                   }
-                }
-              },
+                },
+                { '@type': 'Place', name: 'Bodakdev, Ahmedabad' },
+                { '@type': 'Place', name: 'Sindhubhavan Road, Ahmedabad' },
+                { '@type': 'Place', name: 'Thaltej, Ahmedabad' },
+                { '@type': 'Place', name: 'Vastrapur, Ahmedabad' },
+                { '@type': 'Place', name: 'Satellite, Ahmedabad' },
+                { '@type': 'Place', name: 'Prahlad Nagar, Ahmedabad' },
+                { '@type': 'Place', name: 'Memnagar, Ahmedabad' },
+                { '@type': 'Place', name: 'SG Highway, Ahmedabad' },
+                { '@type': 'Place', name: 'Bopal, Ahmedabad' },
+                { '@type': 'Place', name: 'Bapunagar, Ahmedabad' }
+              ],
               openingHoursSpecification: [
                 {
                   '@type': 'OpeningHoursSpecification',
