@@ -423,9 +423,18 @@ export default function AppointmentPage() {
               description: 'Online consultation booking and clinic contact details for Dr. Harshil Shah.'
             },
             {
-              '@type': 'MedicalClinic',
-              name: 'Dr. Harshil Shah Orthopaedic Clinic',
+              '@type': ['Physician', 'MedicalClinic'],
+              '@id': 'https://www.drharshilshah.com/#practice',
+              name: 'Dr. Harshil Shah',
+              alternateName: 'Dr. Harshil Shah Orthopaedic Clinic',
+              url: 'https://www.drharshilshah.com/appointment',
               telephone: '+91-93167-53985',
+              email: 'contact@drharshilshah.com',
+              hasMap: 'https://maps.app.goo.gl/v94sN3JMwJMwKZYi6?g_st=iw',
+              sameAs: [
+                'https://g.page/r/CVslZq6B3UzgEBM/review',
+                'https://maps.app.goo.gl/v94sN3JMwJMwKZYi6?g_st=iw'
+              ],
               address: {
                 '@type': 'PostalAddress',
                 streetAddress: 'Curis Hospitals, Sindhubhavan Road, Bodakdev',
@@ -433,7 +442,33 @@ export default function AppointmentPage() {
                 addressRegion: 'Gujarat',
                 postalCode: '380054',
                 addressCountry: 'IN'
-              }
+              },
+              areaServed: {
+                '@type': 'City',
+                name: 'Ahmedabad',
+                containedInPlace: {
+                  '@type': 'State',
+                  name: 'Gujarat',
+                  containedInPlace: {
+                    '@type': 'Country',
+                    name: 'India'
+                  }
+                }
+              },
+              openingHoursSpecification: [
+                {
+                  '@type': 'OpeningHoursSpecification',
+                  dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+                  opens: '10:00',
+                  closes: '13:00'
+                },
+                {
+                  '@type': 'OpeningHoursSpecification',
+                  dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+                  opens: '17:00',
+                  closes: '19:00'
+                }
+              ]
             },
             {
               '@type': 'BreadcrumbList',

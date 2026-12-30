@@ -132,13 +132,32 @@ export default function HomePage() {
               worksFor: { '@id': 'https://www.drharshilshah.com/#practice' }
             },
             {
-              '@type': 'Physician',
+              '@type': ['Physician', 'MedicalClinic'],
               '@id': 'https://www.drharshilshah.com/#practice',
-              name: 'Dr. Harshil Shah - Orthopaedic Surgeon',
+              name: 'Dr. Harshil Shah',
+              alternateName: 'Dr. Harshil Shah - Orthopaedic Surgeon',
+              description: 'Dr. Harshil Shah, MS (Ortho), FIAS, FIJR, is an orthopaedic surgeon in Ahmedabad for knee, hip and shoulder care. He trained in robotic and revision joint replacement at HSS New York, complex shoulder reconstruction at MGH Boston, and arthroplasty, arthroscopy and sports medicine at P.D. Hinduja Hospital, Mumbai. He treats arthritis, ligament and meniscus injuries, AVN of the hip, rotator cuff tears, shoulder dislocation and frozen shoulder. Care starts with a clear diagnosis and non-surgical options; surgery is advised when it is needed. Consultations at Curis Hospitals, Bodakdev, and other hospitals in Ahmedabad. Reg. No. G-36119 (Gujarat Medical Council).',
               url: 'https://www.drharshilshah.com/',
+              image: 'https://www.drharshilshah.com/doctor-hero-office.webp',
               medicalSpecialty: 'https://schema.org/Musculoskeletal',
               telephone: '+91-93167-53985',
               email: 'contact@drharshilshah.com',
+              hasMap: 'https://maps.app.goo.gl/v94sN3JMwJMwKZYi6?g_st=iw',
+              sameAs: [
+                'https://g.page/r/CVslZq6B3UzgEBM/review',
+                'https://maps.app.goo.gl/v94sN3JMwJMwKZYi6?g_st=iw',
+                'https://www.instagram.com/drharshilshah_/',
+                'https://www.linkedin.com/in/harshil-shah-45b730321/',
+                'https://www.youtube.com/@drharshilshahh'
+              ],
+              contactPoint: {
+                '@type': 'ContactPoint',
+                telephone: '+91-93167-53985',
+                contactType: 'appointments',
+                areaServed: 'IN',
+                availableLanguage: ['English', 'Hindi', 'Gujarati'],
+                url: 'https://wa.me/919316753985'
+              },
               address: {
                 '@type': 'PostalAddress',
                 streetAddress: 'Curis Hospitals, Sindhubhavan Road, Bodakdev',
@@ -152,6 +171,32 @@ export default function HomePage() {
                 latitude: '23.0450',
                 longitude: '72.5074'
               },
+              areaServed: {
+                '@type': 'City',
+                name: 'Ahmedabad',
+                containedInPlace: {
+                  '@type': 'State',
+                  name: 'Gujarat',
+                  containedInPlace: {
+                    '@type': 'Country',
+                    name: 'India'
+                  }
+                }
+              },
+              openingHoursSpecification: [
+                {
+                  '@type': 'OpeningHoursSpecification',
+                  dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+                  opens: '10:00',
+                  closes: '13:00'
+                },
+                {
+                  '@type': 'OpeningHoursSpecification',
+                  dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+                  opens: '17:00',
+                  closes: '19:00'
+                }
+              ],
               employee: { '@id': 'https://www.drharshilshah.com/#physician' }
             }
           ]
